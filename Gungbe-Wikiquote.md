@@ -6,7 +6,7 @@ Claire Houngan Ayémonna<br><br>
 
 ==Hoyidọ etọn lẹ==<br>
 *Yọnnu lẹ sù hugan sunnu lẹ to fie sunnu po yọnnu po nọ nọpọ́ matin alọwle te, podọ mẹsusu tin he de ma nado wlealọ, titengbe to sunnu jọja lẹ ṣẹnṣẹn, he sọgan yin zẹẹmẹ basina gbọn ninọmẹ akuẹ tọn he ma nọ gọalọna gbẹtọ lẹ nado bẹ whẹndo de jẹeji dali. Ehe lẹpo dohia dọ osẹ́n lọ kẹdẹ ma ko pé nado gọalọna gbẹtọ lẹ nado wlealọ bo hẹn whẹndo yetọn lodo gba.<br>
-**``[http://news.acotonou.com/h/30524.html Code des personnes et de la famille : Quelles avancées après 10 ans d’application?]. acotonou.com, 4 Zósun 2014``
+**``[http://news.acotonou.com/h/30524.html Code des personnes et de la famille : Quelles avancées après 10 ans d’application?]. acotonou.com, 4 Zósun 2014``<br><br>
 
 ==Nọtẹn devo lẹ==<br><br>
 
