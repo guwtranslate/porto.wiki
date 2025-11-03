@@ -1,5 +1,5 @@
 akiza/guw-bj<br><br>
-https://guw.wiktionary.org/
+[guw.wiktionary.org](https://guw.wiktionary.org/)
 ***
 {{g}}<br>
 ==Xogbe yiylɔ==<br>
