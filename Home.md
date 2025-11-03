@@ -1,7 +1,9 @@
 {{ébauche}}
+
 '''{{w}}''', est une ancienne basketteuse, chercheuse et auteure béninoise. Elle est la première femme en Afrique à entraîner une équipe masculine de basket-ball à partir des éliminatoires régionales du Championnat d'Afrique masculin 2017.
 
 ==Citations==
+
 {{citation|citation= Je les vois comme des joueurs avec lesquels je travaille, rien de plus. Le fait qu'ils soient des hommes et que je sois une femme ne me dérange pas. Un entraîneur, c'est un entraîneur, point final. Je fais mon travail, tout simplement. Je ne me laisse pas intimider par eux.}}
 {{Réf Article
  | titre = First woman to coach men's national team in Africa cherishes Benin's FIBA AfroBasket 2017 qualifier experience
@@ -27,5 +29,6 @@
 == Liens externes ==
 
 {{CLEDETRI:Tonon, Brigitte Affidehome}}
+
 [[Catégorie:Personnalité féminine béninoise]]
 
