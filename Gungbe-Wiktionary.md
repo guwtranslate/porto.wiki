@@ -15,7 +15,7 @@ https://guw.wiktionary.org/
 ==Ogbe ɖevo lɛ==<br><br>
 
 ===Glɛnsigbe===<br>
-`*[[wikt:en:broom|broom]]`<br><br>
+`*[[wikt:en:broom|broom]]`<br>
 
 ===Fransegbe===<br>
 `*[[wikt:fr:balai|balai]]`<br><br>
