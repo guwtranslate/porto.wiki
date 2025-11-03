@@ -5,7 +5,7 @@
 ==Citations==
 
 {{citation|citation= Je les vois comme des joueurs avec lesquels je travaille, rien de plus. Le fait qu'ils soient des hommes et que je sois une femme ne me dérange pas. Un entraîneur, c'est un entraîneur, point final. Je fais mon travail, tout simplement. Je ne me laisse pas intimider par eux.}}
-#{{Réf Article
+/n{{Réf Article
  | titre = First woman to coach men's national team in Africa cherishes Benin's FIBA AfroBasket 2017 qualifier experience
  | auteur = FIBA
  | publication = fiba.basketball
