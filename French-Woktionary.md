@@ -15,6 +15,6 @@ https://fr.wiktionary.org/
 {{écouter|lang=guw||audio=}}<br><br>
 
 === {{S|références}} ===<br>
-* {{Source-wikt|guw|ajogàn|}}<br><br>
+`* {{Source-wikt|guw|ajogàn|}}`<br><br>
 
 {{clé de tri|ajogan}}
