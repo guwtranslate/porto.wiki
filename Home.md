@@ -23,7 +23,7 @@
  | url = https://www.fiba.basketball/en/news/afrobasketqualifiers-2017-news-ffirst-woman-to-coach-mens-national-team-in-africa-cherishes-benin-fiba-afrobasket-qualifier-experience
 }}<br><br>
 
-== Liens externes ==<br>
+== Liens externes ==<br><br>
 
 {{CLEDETRI:Tonon, Brigitte Affidehome}}<br>
 ``[[Catégorie:Personnalité féminine béninoise]]``
