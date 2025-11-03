@@ -23,7 +23,7 @@ Brigitte Affidehome Tonon<br><br>
  | date = 30 mars 2017
  | page = url
  | langue = en
- | url = ``https://www.fiba.basketball/en/news/afrobasketqualifiers-2017-news-ffirst-woman-to-coach-mens-national-team-in-africa-cherishes-benin-fiba-afrobasket-qualifier-experience``
+ | url = https://www.fiba.basketball/en/news/afrobasketqualifiers-2017-news-ffirst-woman-to-coach-mens-national-team-in-africa-cherishes-benin-fiba-afrobasket-qualifier-experience
 }}<br><br>
 
 == Liens externes ==<br><br>
