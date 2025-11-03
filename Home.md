@@ -1,4 +1,4 @@
-Brigitte Affidehome Tonon<br>
+Brigitte Affidehome Tonon<br><br>
 [fr.wikiquote.org](https://fr.wikiquote.org/wiki/Wikiquote:Accueil)
 ***
 {{ébauche}}<br>
