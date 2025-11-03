@@ -12,7 +12,7 @@ Brigitte Affidehome Tonon<br><br>
  | date = 30 mars 2017
  | page = url
  | langue = en
- | url = https://www.fiba.basketball/en/news/afrobasketqualifiers-2017-news-ffirst-woman-to-coach-mens-national-team-in-africa-cherishes-benin-fiba-afrobasket-qualifier-experience
+ | url = ``https://www.fiba.basketball/en/news/afrobasketqualifiers-2017-news-ffirst-woman-to-coach-mens-national-team-in-africa-cherishes-benin-fiba-afrobasket-qualifier-experience``
 }}<br><br>
 
 {{citation|citation= J'essaie autant que possible d'établir une bonne relation avec eux pour mener à bien notre travail, et c'est tout. Je les respecte et ils me respectent en retour.}}<br>
@@ -23,7 +23,7 @@ Brigitte Affidehome Tonon<br><br>
  | date = 30 mars 2017
  | page = url
  | langue = en
- | url = https://www.fiba.basketball/en/news/afrobasketqualifiers-2017-news-ffirst-woman-to-coach-mens-national-team-in-africa-cherishes-benin-fiba-afrobasket-qualifier-experience
+ | url = ``https://www.fiba.basketball/en/news/afrobasketqualifiers-2017-news-ffirst-woman-to-coach-mens-national-team-in-africa-cherishes-benin-fiba-afrobasket-qualifier-experience``
 }}<br><br>
 
 == Liens externes ==<br><br>
