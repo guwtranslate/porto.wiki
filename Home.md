@@ -1,4 +1,5 @@
-Brigitte Affidehome Tonon 
+Brigitte Affidehome Tonon<br>
+fr.wikiquote.org
 ***
 {{ébauche}}<br>
 '''{{w}}''', est une ancienne basketteuse, chercheuse et auteure béninoise. Elle est la première femme en Afrique à entraîner une équipe masculine de basket-ball à partir des éliminatoires régionales du Championnat d'Afrique masculin 2017.<br><br>
