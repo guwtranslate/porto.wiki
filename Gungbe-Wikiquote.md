@@ -1,5 +1,5 @@
 Claire Houngan Ayémonna<br><br>
-https://guw.wikiquote.org/wiki/Weda_Tangan
+[guw.wikiquote.org](https://guw.wikiquote.org/)
 ***
 {{g}}<br>
 '''``[[w:Claire Houngan Ayémonna|Claire Houngan Ayémonna]]``''', heyin ``[[jiji]]`` to 13 Avivọsun 1959, to Abomey, yin whẹdatọ Bénin tọn po tonudọtọ de po. E yin agbagogán whẹho whẹndo tọn, hihọ́ m-basinamẹ lẹdo tọn, po pọninọ whẹndo tọn po dai sọn Nuwhàsun 2001 jẹ Ayidosun 2003 to gandudu Togán Mathieu Kérékou tọn mẹ. E yin avùnhotọ de he nọ wazọ́n nado gọalọna ovi lẹ po whẹndo lẹ po.<br><br>
