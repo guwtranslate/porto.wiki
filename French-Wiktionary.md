@@ -1,5 +1,5 @@
 ajogàn<br><br>
-https://fr.wiktionary.org/
+[fr.wiktionary.org](https://fr.wiktionary.org/)
 ***
 {{en construction}}<br>
 == {{langue|guw}} ==<br>
