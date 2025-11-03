@@ -1,17 +1,23 @@
-{{en construction}}
-== {{langue|guw}} ==
-=== {{S|étymologie}} ===
-: {{ébauche-étym|guw}}
+akiza/guw-bj<br><br>
+https://guw.wiktionary.org/
+***
+{{g}}<br>
+==Xogbe yiylɔ==<br>
+`*[[w:en:Help:IPA|IPA]]: /ā.kī.zā/`<br>
+*`[[Wepo:Guw-ng-akiza.ogg|left|]]<br>`<br><br>
 
-=== {{S|nom|guw}} ===
-'''ajogàn''' {{pron||guw}}
-# [[cymbale#fr|Cymbale]].
-#* {{exemple|Victoria wẹ nọ hò '''ajogàn'''.|sens=Victoria jouait de la cymbale.|lang=guw}}
 
-=== {{S|prononciation}} ===
-{{écouter|lang=guw||audio=}}
+==Nyǐkɔgbe==<br>
+'''akiza''' (''`[[húgǎn-ɖokpó]]`'': '''`[[akiza lɛ]]`''')<br>
+`#[[Wepo:BroomsforSale.jpg|thumb|akiza lɛ]]`'''akiza''' wɛ nɔ yiyizan nadó zà abomɛ kpó gbonu kpó to xwegbe.
+#:'''''akiza''' gaga wɛ Dosu nɔ yi zan.''<br><br>
 
-=== {{S|références}} ===
-* {{Source-wikt|guw|ajogàn|}}
+==Ogbe ɖevo lɛ==<br><br>
 
-{{clé de tri|ajogan}}
+===Glɛnsigbe===<br>
+`*[[wikt:en:broom|broom]]`<br><br>
+
+===Fransegbe===<br>
+`*[[wikt:fr:balai|balai]]`<br><br>
+
+`[[Adà:Nyǐkɔgbe]]`
