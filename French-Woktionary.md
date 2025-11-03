@@ -1,20 +1,20 @@
 ajogàn<br><br>
 https://fr.wiktionary.org/
 ***
-{{en construction}}<br>
-== {{langue|guw}} ==<br>
-=== {{S|étymologie}} ===<br>
-: {{ébauche-étym|guw}}<br><br>
+``{{en construction}}
+== {{langue|guw}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|guw}}
 
-=== {{S|nom|guw}} ===<br>
-'''ajogàn''' {{pron||guw}}<br>
-``# [[cymbale#fr|Cymbale]]``.<br>
-``#* {{exemple|Victoria wẹ nọ hò '''ajogàn'''.|sens=Victoria jouait de la cymbale.|lang=guw}}``<br><br>
+=== {{S|nom|guw}} ===
+'''ajogàn''' {{pron||guw}}
+# [[cymbale#fr|Cymbale]].
+#* {{exemple|Victoria wẹ nọ hò '''ajogàn'''.|sens=Victoria jouait de la cymbale.|lang=guw}}
 
-=== {{S|prononciation}} ===<br>
-{{écouter|lang=guw||audio=}}<br><br>
+=== {{S|prononciation}} ===
+{{écouter|lang=guw||audio=}}
 
-=== {{S|références}} ===<br>
-* {{Source-wikt|guw|ajogàn|}}<br><br>
+=== {{S|références}} ===
+* {{Source-wikt|guw|ajogàn|}}
 
-{{clé de tri|ajogan}}
+{{clé de tri|ajogan}}``
