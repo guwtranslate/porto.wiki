@@ -29,4 +29,4 @@
 == Liens externes ==
 
 {{CLEDETRI:Tonon, Brigitte Affidehome}}
-[[Catégorie:Personnalité féminine béninoise]]
+``[[Catégorie:Personnalité féminine béninoise]]``
