@@ -1,5 +1,5 @@
 Angola/guw-bj<br><br>
-https://guw.wikipedia.org/
+[guw.wikipedia.org](https://guw.wikipedia.org/)
 ***
 {{g}}<br>
 '''Angola''', xe tindó nyǐkɔ gigɔ '''Republic of Angola''' tɔn, nyí otò ɖé to xùwaji Aflika tɔn. É tindó dógbó xɛ Namibia to xùwaji, Democratic Republic of the Congo to agewaji, kpóɖɔ Zambia to hwèzɛtɛn-waji. Dógbó etɔn to hwèyixɔ-waji wɛ bɔdó Oxù Atlantic tɔn go. Xuto etɔn ɖite ná kilomɛtlu 1600. Tòɖaxó tatɔ́-tònɔ Angola tɔn wɛ Luanda. Onú jɔwamɔ tɔn susu wɛ otò lɔ tindó. Angola wɛ nyí otò cinawetɔ xe klo húgǎn to ``[[Aflika]]``. Tòɖaxó tatɔ́-tònɔ lɔ kpó tòɖaxó xe ján húgǎn kpó to Angola wɛ Luanda. Angola nyí ɖokpó to hagbɛ́ Gbekɔnɖokpɔ Aflika tɔn lɛ mɛ, titobasínanu otò xe nɔ dó Portugal-gbè lɛ tɔn, Gbekɔnɖokpɔ Latin tɔn, titobasínanu lɔ ná jijɔxo kpó gbekɔnɖokpɔ kpó to Xùwaji Atlantic tɔn, kpóɖɔ titobasínanu lɔ ná nukɔnyiyi to xùwaji Aflika tɔn.<br><br>
