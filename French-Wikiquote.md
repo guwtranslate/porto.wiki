@@ -21,14 +21,14 @@ Brigitte Affidehome Tonon
 `}}`<br><br>
 
 `{{citation|citation= J'essaie autant que possible d'établir une bonne relation avec eux pour mener à bien notre travail, et c'est tout. Je les respecte et ils me respectent en retour.}}`<br>
-`{{Réf Article`
- `| titre = First woman to coach men's national team in Africa cherishes Benin's FIBA AfroBasket 2017 qualifier experience`
- `| auteur = FIBA`
- `| publication = fiba.basketball`
- `| date = 30 mars 2017`
- `| page = url`
- `| langue = en`
- `| url = https://www.fiba.basketball/en/news/afrobasketqualifiers-2017-news-ffirst-woman-to-coach-mens-national-team-in-africa-cherishes-benin-fiba-afrobasket-qualifier-experience`
+`{{Réf Article`<br>
+ `| titre = First woman to coach men's national team in Africa cherishes Benin's FIBA AfroBasket 2017 qualifier experience`<br>
+ `| auteur = FIBA`<br>
+ `| publication = fiba.basketball`<br>
+ `| date = 30 mars 2017`<br>
+ `| page = url`<br>
+ `| langue = en`<br>
+ `| url = https://www.fiba.basketball/en/news/afrobasketqualifiers-2017-news-ffirst-woman-to-coach-mens-national-team-in-africa-cherishes-benin-fiba-afrobasket-qualifier-experience`<br>
 `}}`<br><br>
 
 `== Liens externes ==`
