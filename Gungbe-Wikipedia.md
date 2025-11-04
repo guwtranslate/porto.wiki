@@ -14,7 +14,7 @@ Angola wɛ nyí otò ko-nukúnatɔ̀ntɔ xe klo húgǎn to ayihɔ́n mɛ. Angola
 Maɖozɛnzɛn ninɔmɛ yozò tɔn Angola tɔn to xuto nyí 61 °F to avivɔ-hwenu kpóɖɔ 70 °F to alunlun mɛ. É tindó osaa awe, exe nyí ojlɛ alunlun tɔn sɔ́n Nuxwàsun jɛ Kónyàsun kpóɖɔ ojlɛ jikun tɔn xe yozò sɔ́n Abɔ̀xúsun jɛ Liɖosun.
 <br><br>
 ==Nǔgbó lɛ gandó mɛxe nɔ nɔ̀ otò lɔ mɛ lɛ go==<br>
-``[[Wepo:Angola Map.jpg|thumb|Yẹdide otò Angola tọn]]``<br>
+``[[Wepo:Angola Map.jpg|thumb|Yɛɖiɖe otò Angola tɔn]]``<br>
 Angola tindó tòmɛnu 25,789,0245 to 2014.
 <br><br>
 ==Alodlɛndónù lɛ==<br>
