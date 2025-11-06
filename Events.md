@@ -1,7 +1,7 @@
 w.wiki/FvDN
 
 
-https://w.wiki/Fxe5
+w.wiki/Fxe5
 
 
-https://w.wiki/Fxe7
+w.wiki/Fxe7
