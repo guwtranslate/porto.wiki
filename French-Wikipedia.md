@@ -2,7 +2,7 @@ Kojo Dadson
 <br><br>
 [fr.wikipedia.org](https://fr.wikipedia.org/)
 
-`==Endorsement from ~~~==`
+`==Endorsement from ~~~==`<br>
 `Je soutiens cette proposition en raison de l'ordre du jour détaillé.~~~~`
 
 https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Rapid_Fund/Ateliers_d%27%C3%A9dition_de_Wiktionnaire_%C3%A0_Porto-Novo_2026_(ID:_23632387)
