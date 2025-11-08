@@ -39,7 +39,7 @@ FNF<br><br>
 ***
 
 https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Rapid_Fund/Ateliers_d%27%C3%A9dition_de_Wiktionnaire_%C3%A0_Porto-Novo_2026_(ID:_23632387)
-<br>
+<br><br>
 `Wiktionnnaire`<br><br>
 ***
 `== Endorsement from ~~~==`<br>
