@@ -2,14 +2,6 @@ Kojo Dadson
 <br><br>
 [fr.wikipedia.org](https://fr.wikipedia.org/)
 
-`==Endorsement from ~~~==`<br>
-`Je soutiens cette proposition en raison de l'ordre du jour détaillé.~~~~`
-
-https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Rapid_Fund/Ateliers_d%27%C3%A9dition_de_Wiktionnaire_%C3%A0_Porto-Novo_2026_(ID:_23632387)
-
-https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Rapid_Fund/F%C3%A9minisme_et_Folklore_2026_%C3%A0_Porto-Novo_(ID:_23633581)
-***
-
 `{{en cours}}`<br>
 `'''Emmanuel Kojo Dadson''', né en 1953 et mort le 9 février 2021 à [[Accra]], est un acteur, réalisateur, producteur et musicien [[Ghana|ghanéen]]. Figure majeure du cinéma et de la télévision au Ghana, il est notamment connu pour son rôle dans la série ''[[Home Sweet Home (Ghanaian TV series)|Home Sweet Home]]''<ref name=":0">{{Lien web`
 `|url=https://www.graphic.com.gh/entertainment/showbiz-news/actor-kojo-dadson-passes-on.html`<br>
