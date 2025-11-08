@@ -12,21 +12,19 @@ https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Ra
 Acherifatou
 Zoulehathadjui
 
+FNF
+`==Endorsement from ~~~==`<br>
+`J'approuve ce projet car il repose sur un fort engagement communautaire. L'utilisation de réseaux, de langues et de ressources locales rend cette initiative inclusive, accessible et véritablement percutante. Ce sera un projet bénéfique et durable pour la communauté. ~~~~`<br><br>
 
-Je soutiens pleinement cette proposition car elle met non seulement l’accent sur le développement des compétences essentielles des participants, mais favorise également la motivation, l’engagement durable et la participation active à long terme dans les projets concernés.
-
-
-
-Variante 1 :
-Je soutiens cette proposition car elle valorise le développement des compétences individuelles et collectives, tout en encourageant l’implication active et l’engagement durable des participants sur le long terme.
-
+`==Endorsement from ~~~==`<br>
+`Je soutiens cette proposition car elle met en valeur les femmes et leurs histoires. Il représente un véritable pas vers l’égalité des savoirs, en permettant aux voix féminines d’être plus visibles et reconnues. ~~~~`<br><br>
 
 
-Variante 2 :
-Je suis favorable à cette proposition puisqu’elle favorise non seulement l’acquisition de compétences essentielles, mais stimule également la motivation et l’engagement continu des personnes impliquées dans le projet.
+`==Endorsement from ~~~==`<br>
+`Je soutiens ce projet car il contribue à préserver et à valoriser notre patrimoine culturel. Documenter le folklore et les histoires des femmes locales contribuera à transmettre notre mémoire collective aux générations futures. ~~~~`<br><br>
 
+`==Endorsement from ~~~==`<br>
+`Ce projet encourage la participation active des femmes. Il crée un espace où chacun peut apprendre, partager et collaborer pour enrichir Wikipédia. ~~~~`<br><br>
 
-
-Variante 3 :
-Je soutiens cette initiative car elle combine le renforcement des compétences avec la promotion d’une participation active et durable, garantissant ainsi un engagement solide et bénéfique sur le long terme.
-
+`==Endorsement from ~~~==`<br>
+`J'apprécie particulièrement l'approche de formation et d'accompagnement proposée. Il permettra aux participants d’acquérir des compétences numériques utiles. ~~~~`
