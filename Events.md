@@ -9,8 +9,16 @@ https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Ra
 ***
 
 
-Acherifatou
-Zoulehathadjui
+Acherifatou<br>
+Zoulehathadjui <br>
+Josephine Aovivi <br>
+Sosusa <br>
+Sambenou <br>
+Kpokpome<br>
+Djoumai814<br>
+Julienneasa<br>
+Christypossou<br>
+Moufid24<br>
 
 FNF<br><br>
 `==Endorsement from ~~~==`<br>
