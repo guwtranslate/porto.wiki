@@ -2,7 +2,7 @@ https://meta.wikimedia.org/wiki/Event:Ateliers_SheSaid_2025_%C3%A0_Porto-Novo
 
 
 
-https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Rapid_Fund/Ateliers_d%27%C3%A9dition_de_Wiktionnaire_%C3%A0_Porto-Novo_2026_(ID:_23632387)
+
 
 
 https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Rapid_Fund/F%C3%A9minisme_et_Folklore_2026_%C3%A0_Porto-Novo_(ID:_23633581)
@@ -28,8 +28,12 @@ FNF<br><br>
 
 `==Endorsement from ~~~==`<br>
 `J'apprécie particulièrement l'approche de formation et d'accompagnement proposée. Il permettra aux participants d’acquérir des compétences numériques utiles. ~~~~`<br><br>
+***
 
+https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Rapid_Fund/Ateliers_d%27%C3%A9dition_de_Wiktionnaire_%C3%A0_Porto-Novo_2026_(ID:_23632387)
+<br>
 `Wiktionnnaire`<br><br>
+***
 `== Endorsement from ~~~==`<br>
 `Je vois un grand potentiel dans cette proposition pour inspirer des initiatives similaires dans d’autres communautés linguistiques. Il encourage un effort collectif pour enrichir le Wiktionnaire avec des ressources variées et des perspectives linguistiques diverses, ce qui renforcera la visibilité et la valeur des langues locales. ~~~~`<br><br>
 
