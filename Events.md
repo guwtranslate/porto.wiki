@@ -27,4 +27,23 @@ FNF<br><br>
 `Ce projet encourage la participation active des femmes. Il crée un espace où chacun peut apprendre, partager et collaborer pour enrichir Wikipédia. ~~~~`<br><br>
 
 `==Endorsement from ~~~==`<br>
-`J'apprécie particulièrement l'approche de formation et d'accompagnement proposée. Il permettra aux participants d’acquérir des compétences numériques utiles. ~~~~`
+`J'apprécie particulièrement l'approche de formation et d'accompagnement proposée. Il permettra aux participants d’acquérir des compétences numériques utiles. ~~~~`<br><br>
+
+`Wiktionnnaire`<br><br>
+`== Endorsement from ~~~==`<br>
+`Je vois un grand potentiel dans cette proposition pour inspirer des initiatives similaires dans d’autres communautés linguistiques. Il encourage un effort collectif pour enrichir le Wiktionnaire avec des ressources variées et des perspectives linguistiques diverses, ce qui renforcera la visibilité et la valeur des langues locales. ~~~~`<br><br>
+
+`== Endorsement from ~~~==`<br>
+`La proposition d’organiser des ateliers de formation sur le Wiktionnaire pour les Wiki-Advocates Bénin est essentielle, car elle favorise l’inclusion et la diversité au sein du Wiktionnaire français et du Wiktionnaire gun-gbe. Cela contribue à donner plus de place aux langues sous-représentées, qui méritent également d’être documentées et reconnues. ~~~~`<br><br>
+
+`== Endorsement from ~~~==`<br>
+`L'ajout des mots gun-gbe et aja-gbe au Wiktionnaire français et au Wiktionnaire Gun-Gbe représente une avancée importante pour la diversité linguistique dans les projets Wikimédia. Cette initiative s'aligne clairement sur la Stratégie du Mouvement, qui vise à promouvoir l'inclusion et la représentation équitable de tous les groupes linguistiques. ~~~~`<br><br>
+
+`== Endorsement from ~~~==`<br>
+`Je soutiens ce projet car il renforce la capacité des participants à documenter leur propre langue. ~~~~`<br><br>
+
+`== Endorsement from ~~~==`<br>
+`Ce projet favorise la transmission des savoirs linguistiques intergénérationnels. Il crée un espace où les locuteurs natifs peuvent collaborer pour enrichir les ressources pédagogiques accessibles à tous. ~~~~`<br><br>
+
+`== Endorsement from ~~~==`<br>
+`J'apprécie particulièrement la dimension communautaire de cette proposition. Il encourage la création d'un réseau local d'éditeurs engagés dans la documentation, la traduction et la préservation de l'ajagbe et du gungbe. ~~~~`
