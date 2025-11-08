@@ -1,38 +1,91 @@
-Jeannette Schmidt Degener
+Kojo Dadson
 <br><br>
 [fr.wikipedia.org](https://fr.wikipedia.org/)
 ***
 
 `{{en cours}}`<br>
-`'''Jeannette Schmidt Degener''', née en [[1926]] et décédée le 19 février 2017 à [[Montauban]] ([[France]]), est une femme d'affaires, féministe et femme politique [[Nigérienne]]. Membre de l'organisation pour les droits des femmes [[Union des Femmes du Niger]], elle s'engage dans la politique dans les années 1960. De 1996 à 1999, elle est la seule femme à siéger à l’[[Assemblée nationale (Niger)|Assemblée nationale]] du [[Niger]] et est élue quatrième vice-présidente de son bureau. Elle joue un rôle clé dans la campagne visant à relever l'[[âge légal du mariage]] des filles de 12 à 16 ans<ref name=":01">{{Lien web |url=https://nigerdiaspora.net/33-societe/401-dimanche-26-fevrier-2017-22-01-in-memoriam-repose-en-paix-mme-schmidt-4eme-vice-president-du-bureau-de-l-assemblee-nationale-du-niger-1996-1999 |titre=In memoriam : Repose en paix, Mme Schmidt |site=Niger Diaspora |auteur= |date=26 février 2017 |consulté le=6 novembre 2025 |archive-url=https://web.archive.org/web/20231030101010/https://nigerdiaspora.net/33-societe/401-dimanche-26-fevrier-2017-22-01-in-memoriam-repose-en-paix-mme-schmidt-4eme-vice-president-du-bureau-de-l-assemblee-nationale-du-niger-1996-1999 |archive-date=30 octobre 2023}}</ref>{{,}}<ref name=":02">{{Lien web |url=https://www.ladepeche.fr/article/1999/02/21/271090-la-valeur-des-mots.html |titre=La valeur des mots |site=La Dépêche du Midi |auteur= |date=21 février 1999 |consulté le=6 novembre 2025 |archive-url=https://web.archive.org/web/20231030101111/https://www.ladepeche.fr/article/1999/02/21/271090-la-valeur-des-mots.html |archive-date=30 octobre 2023}}</ref>.`<br>
+`'''Emmanuel Kojo Dadson''', né en 1953 et mort le 9 février 2021 à [[Accra]], est un acteur, réalisateur, producteur et musicien [[Ghana|ghanéen]]. Figure majeure du cinéma et de la télévision au Ghana, il est notamment connu pour son rôle dans la série ''[[Home Sweet Home (Ghanaian TV series)|Home Sweet Home]]''<ref name=":0">{{Lien web`
+`|url=https://www.graphic.com.gh/entertainment/showbiz-news/actor-kojo-dadson-passes-on.html`<br>
+`|titre=Actor Kojo Dadson passes on`<br>
+`|site=Graphic Online`<br>
+`|date=10 février 2021`<br>
+`|consulté le=7 novembre 2025`<br>
+`}}</ref>.`<br>
 
 `== Biographie ==`<br>
+`Kojo Dadson grandit dans un environnement favorable aux arts, où il développe un intérêt précoce pour le jeu dramatique. Il passe une partie de son enfance à [[Accra]], puis poursuit sa scolarité au Royaume-Uni, à Grenville College, où il participe à des activités théâtrales scolaires<ref>{{Lien web`<br>
+`|url=https://www.ghlinks.com.gh/emmanuel-kojo-dadson-biography/`<br>
+`|titre=Emmanuel Kojo Dadson Biography`<br>
+`|site=GhLinks`<br>
+`|date=10 février 2021`<br>
+`|consulté le=7 novembre 2025`<br>
+`}}</ref>. Par la suite, il rentre au Ghana et s’engage pleinement dans le cinéma et la télévision.`<br>
 
-`=== Origines et jeunesse ===`<br>
-`Jeannette Schmidt Degener est née en [[1926]], d'une mère [[Touaregs|touarègue]] et d'un père français. Son grand-père maternel est [[Ag Mohammed Wau Teguidda Kaocen]], qui a dirigé une révolte en 1916 contre la domination coloniale française<ref name=":01"/>{{,}}<ref name=":02"/>.`<br><br>
+`== Carrière ==`<br>
+`Kojo Dadson se fait connaître du grand public à partir des années 1990 et 2000 grâce à ses rôles tant comiques que dramatiques. Il devient une figure familière de la télévision ghanéenne à travers des séries populaires telles que ''[[Home Sweet Home (Ghanaian TV series)|Home Sweet Home]]'', où son interprétation du rôle paternel marque durablement les spectateurs<ref>{{Lien web`<br>
+`|url=https://www.myjoyonline.com/home-sweet-home-star-kojo-dadson-dies-2-weeks-after-his-wifes-death/`<br>
+`|titre=Home Sweet Home star Kojo Dadson dies 2 weeks after his wife's death`<br>
+`|site=MyJoyOnline`<br>
+`|date=10 février 2021`<br>
+`|consulté le=7 novembre 2025`<br>
+`}}</ref>. Il apparaît également dans ''[[Sun City (TV series)|Sun City]]'', ''Run Baby Run'', ''Elmina'' et plusieurs films locaux.`<br>
 
-`=== Carrière ===`<br>
-`Schmidt Degener commence sa carrière dans le secteur des affaires, en se spécialisant dans l'import-export et la gestion d'hôtels et de restaurants. En 1960, elle adhère au [[Parti progressiste nigérien – Rassemblement démocratique africain]] (PPN-RDA) et s’engage activement dans l’association féministe Union des Femmes du Niger.`<br>
+`En parallèle à son activité d’acteur, il réalise et produit certaines œuvres audiovisuelles, contribuant à l’essor de la production télévisuelle au Ghana<ref name=":1">{{Lien web`
+`|url=https://3news.com/recovering-from-stroke-the-story-of-veteran-actor-kojo-dadson-video/`<br>
+`|titre=Recovering from stroke: The story of veteran actor Kojo Dadson`<br>
+`|auteur=Isaac Essel`<br>
+`|site=3News`<br>
+`|date=3 juin 2020`<br>
+`|consulté le=7 novembre 2025`<br>
+`}}</ref>.`<br><br>
 
-`Au début des années 1990, elle rejoint la [[Convention démocratique et sociale]] (CDS-Rahama), soutenant le président [[Mahamane Ousmane]]. Après le coup d'État mené par [[Ibrahim Baré Maïnassara]], elle apporte son soutien au comité de soutien de ce dernier et intègre l'[[Union nationale des indépendants pour le renouveau démocratique]] (UNIRD), remplacée peu après par le [[Rassemblement pour la démocratie et le progrès (Niger)|Rassemblement pour la démocratie et le progrès]] (RDP-Jama)<ref name="Kéré">{{Ouvrage |auteur=Catherine Kéré |titre=Biographie de madame Ki-Zerbo, Yénouyaba Georges Madiéga, Oumarou Nao in Burkina Faso. Cent ans d'histoire, 1895–1995 |éditeur=Karthala |lieu= |année=2003 |isbn=2-84586-431-0 |page=1071}}</ref>.`<br>
+`=== Filmographie sélective ===`
+`* ''[[Love Brewed in the African Pot]]''`<br>
+`* ''[[Run Baby Run (2012 film)|Run Baby Run]]'' (2007)`<br>
+`* ''[[Home Sweet Home (Ghanaian TV series)|Home Sweet Home]]''`<br>
+`* ''[[Sun City (TV series)|Sun City]]'' (2003-2005)`<br>
+`* ''Elmina'' (2010)`<br>
+`* ''Doctor Love'' (2012)`<br>
 
-`Lors des [[élections législatives nigériennes de 1996]], elle est élue députée pour la [[Commune I (Niamey)|Commune I]] de la capitale [[Niamey]] et siège à l’[[Assemblée nationale (Niger)|Assemblée nationale]] jusqu'en 1999. Seule femme parlementaire pendant la Quatrième République nigérienne, elle est élue quatrième vice-présidente du bureau de l'Assemblée. Elle milite avec succès pour relever l'âge légal minimum du mariage des filles, qui passe de 12 à 16 ans<ref name=":01"/>{{,}}<ref name=":02"/>.`<br><br>
+`== Influence et contribution ==`<br>
+`Kojo Dadson est considéré comme l’une des figures qui ont contribué à élever les standards de la production télévisuelle au Ghana. Son style de jeu, alliant humour et expressivité, a marqué une génération de téléspectateurs et inspiré de nombreux acteurs émergents<ref>{{Lien web`
+`|url=https://www.ghanaweb.com/GhanaHomePage/entertainment/Kojo-Dadson-bounces-back-as-a-musician-691058`<br>
+`|titre=Kojo Dadson bounces back as a musician`<br>
+`|site=GhanaWeb`<br>
+`|date=8 octobre 2018`<br>
+`|consulté le=7 novembre 2025`<br>
+`|langue=en`<br>
+`}}</ref>.`<br><br>
 
-`=== Décès ===`<br>
-`Jeannette Schmidt Degener décède le 19 février 2017 à [[Montauban]], en [[France]]. Elle était mariée au consul honoraire des [[Pays-Bas]] au Niger et avait cinq enfants<ref name=":01"/>.`<br>
+`== Distinctions ==`<br>
+`Il reçoit un prix honorifique lors des Ghana Actors and Entertainers Awards (GAEA) pour l’ensemble de sa carrière, en même temps que d’autres personnalités du cinéma ghanéen, dont [[Grace Omaboe]]<ref>{{Lien web`
+`|url=https://www.graphic.com.gh/entertainment/showbiz-news/grace-omaboe-kojo-dadson-honoured-by-gaea.html`<br>
+`|titre=Grace Omaboe, Kojo Dadson honoured by GAEA`<br>
+`|site=Graphic Online`<br>
+`|consulté le=7 novembre 2025`<br>
+`<br>}}</ref>.`<br>
+
+`== Problèmes de santé ==`<br>
+`En 2012, Kojo Dadson est victime d’un accident vasculaire cérébral sur un plateau de tournage, ce qui affecte durablement sa mobilité et son élocution<ref name=":1"/>. Durant sa convalescence, il se tourne davantage vers la musique, enregistrant plusieurs chansons à domicile<ref>{{Lien web`
+`|url=https://www.ghanaweb.com/GhanaHomePage/entertainment/Veteran-actor-Kojo-Dadson-makes-first-public-appearance-after-stroke-544305`<br>
+`|titre=Veteran actor Kojo Dadson makes first public appearance after stroke`<br>
+`|site=GhanaWeb`<br>
+`|date=4 juin 2017`<br>
+`|consulté le=7 novembre 2025`<br>
+`<br>}}</ref>.`<br>
+
+`== Mort ==`<br>
+`Kojo Dadson meurt le 9 février 2021 à l’[[Hôpital universitaire de Korle-Bu]] à Accra, alors qu’il recevait une dialyse pour des complications rénales. Son décès survient deux semaines après celui de son épouse, ce qui suscite une forte émotion dans le milieu artistique ghanéen<ref name=":0"/>{{,}}<ref name=":1"/>.`<br><br>
 
 `== Notes et références ==`<br>
 `{{Références}}`<br>
 
-`{{Autorité}}`<br>
-`{{DEFAULTSORT:Schmidt Degener, Jeannette}}`<br>
+`== Liens externes ==`<br>
+`* {{IMDb name|1848499}}`<br>
 
-`[[Catégorie:Naissance en 1926]]`<br>
-`[[Catégorie:Décès en février 2017]]`<br>
-`[[Catégorie:Féministe nigérienne]]`<br>
-`[[Catégorie:Femme politique nigérienne]]`<br>
-`[[Catégorie:Député du Niger]]`<br>
-`[[Catégorie:Personnalité du XXe siècle]]`<br>
-`[[Catégorie:Personnalité du XXIe siècle]]`<br>
-`[[Catégorie:Femme d'affaires]]`<br>
-`[[Catégorie:Militant pour les droits des femmes]]`<br>
+`{{DEFAULTSORT:Dadson, Kojo}}`<br>
+`[[Catégorie:Acteur ghanéen]]`<br>
+`[[Catégorie:Naissance en 1953]]`<br>
+`[[Catégorie:Décès en février 2021]]`<br>
+`[[Catégorie:Décès à Accra]]`<br>
+`[[Catégorie:Cinéma ghanéen]]`<br>
