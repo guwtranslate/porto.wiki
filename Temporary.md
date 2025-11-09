@@ -1,97 +1,23 @@
-`awhànfuntọ`
-
-`== {{langue|guw}} ==`
-`=== {{S|étymologie}} ===`
-`: {{ébauche-étym|guw}}`
-
-`=== {{S|nom|guw}} ===`
-`'''awhànfuntọ''' {{pron||guw}}`
-`# [[soldat#fr|Soldat]].`
-`#* {{exemple|Ogangbakun nọ basi hihọ́na ota '''awhànfuntọ''' tọn po apọ̀n etọn po.|sens=Un casque protégeait la tête et le cerveau du soldat.|lang=guw}}`
-
-`=== {{S|prononciation}} ===`
-`{{ébauche-pron|guw}}`
-
-`=== Formes alternatives ===`
-`* {{lien|ahwànfuntɔ|guw}}`
-
-`=== {{S|références}} ===`
-`*{{Source-wikt|guw|awhànfuntọ|}}`
- 
-`{{clé de tri|awhanfuntọ}}`
-
-
-
+`alọpáhomẹ`<br><br>
+fr.wiktionary.org
 ***
-`alọsu`
 
-`== {{langue|guw}} ==`
-`=== {{S|étymologie}} ===`
-`: {{ébauche-étym|guw}}`
+`== {{langue|guw}} ==`<br>
+`=== {{S|étymologie}} ===`<br>
+`: {{ébauche-étym|guw}}`<br><br>
 
-`=== {{S|nom|guw}} ===`
-`'''alọsu''' {{pron||guw}}`
-`# [[pouce#fr|Pouce]].`
+`=== {{S|nom|guw}} ===`<br>
+`'''alọpáhomẹ''' {{pron||guw}}`<br>
+`# [[paume#fr|Paume]].`<br>
+`#* {{exemple|E do '''alọpáhomẹ''' etọn hia ẹ.|sens=Il lui montra sa paume.|lang=guw}}`<br><br>
 
-`#* {{exemple|E do '''alọsu''' etọn hia ẹ.|sens=Il lui montra sa pouce.|lang=guw}}`
+`=== {{S|prononciation}} ===`<br>
+`{{ébauche-pron|guw}}`<br><br>
 
-`=== {{S|prononciation}} ===`
-`{{ébauche-pron|guw}}`
+`=== Formes alternatives ===`<br>
+`* {{lien|alɔkpáxomɛ|guw}}`<br><br>
 
-`=== Formes alternatives ===`
-`* {{lien|alɔsu|guw}}`
-
-`=== {{S|références}} ===`
-`*{{Source-wikt|guw|alọsu|}}`
-
-`{{clé de tri|alọsu}}`
-
-
-***
-`alọnuwe`
-
-
-`== {{langue|guw}} ==`
-`=== {{S|étymologie}} ===`
-`: {{ébauche-étym|guw}}`
-
-`=== {{S|nom|guw}} ===`
-`'''alọnuwe''' {{pron||guw}}`
-`# [[brochure#fr|Brochure]].`
-`#* {{exemple|Dlapọn nado yí '''alọnuwe''' lọ na ẹn yin bibasi ganji.|sens=La visite pour remettre la brochure s'est bien déroulée.|lang=guw}}`
-
-`=== {{S|prononciation}} ===`
-`{{ébauche-pron|guw}}`
-
-`=== Formes alternatives ===`
-`* {{lien|alɔnuwe|guw}}`
-
-`=== {{S|références}} ===`
-`*{{Source-wikt|guw|alọnuwe|}}`
-
-`{{clé de tri|alọnuwe}}`
-
-
-
-***
-`alọpáhomẹ`
-
-`== {{langue|guw}} ==`
-`=== {{S|étymologie}} ===`
-`: {{ébauche-étym|guw}}`
-
-`=== {{S|nom|guw}} ===`
-`'''alọpáhomẹ''' {{pron||guw}}`
-`# [[paume#fr|Paume]].`
-`#* {{exemple|E do '''alọpáhomẹ''' etọn hia ẹ.|sens=Il lui montra sa paume.|lang=guw}}`
-
-`=== {{S|prononciation}} ===`
-`{{ébauche-pron|guw}}`
-
-`=== Formes alternatives ===`
-`* {{lien|alɔkpáxomɛ|guw}}`
-
-`=== {{S|références}} ===`
-`*{{Source-wikt|guw|alọpáhomẹ|}}`
+`=== {{S|références}} ===`<br>
+`*{{Source-wikt|guw|alọpáhomẹ|}}`<br><br>
 
 `{{clé de tri|alọpahomẹ}}`
