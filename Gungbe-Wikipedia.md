@@ -1,26 +1,46 @@
-Angola/guw-bj<br><br>
+Seychelles/guw-bj<br><br>
 [guw.wikipedia.org](https://guw.wikipedia.org/)
 ***
-{{g}}<br>
-'''Angola''', xe tindó nyǐkɔ gigɔ '''Republic of Angola''' tɔn, nyí otò ɖé to xùwaji Aflika tɔn. É tindó dógbó xɛ Namibia to xùwaji, Democratic Republic of the Congo to agewaji, kpóɖɔ Zambia to hwèzɛtɛn-waji. Dógbó etɔn to hwèyixɔ-waji wɛ bɔdó Oxù Atlantic tɔn go. Xuto etɔn ɖite ná kilomɛtlu 1600. Tòɖaxó tatɔ́-tònɔ Angola tɔn wɛ Luanda. Onú jɔwamɔ tɔn susu wɛ otò lɔ tindó. Angola wɛ nyí otò cinawetɔ xe klo húgǎn to ``[[Aflika]]``. Tòɖaxó tatɔ́-tònɔ lɔ kpó tòɖaxó xe ján húgǎn kpó to Angola wɛ Luanda. Angola nyí ɖokpó to hagbɛ́ Gbekɔnɖokpɔ Aflika tɔn lɛ mɛ, titobasínanu otò xe nɔ dó Portugal-gbè lɛ tɔn, Gbekɔnɖokpɔ Latin tɔn, titobasínanu lɔ ná jijɔxo kpó gbekɔnɖokpɔ kpó to Xùwaji Atlantic tɔn, kpóɖɔ titobasínanu lɔ ná nukɔnyiyi to xùwaji Aflika tɔn.<br><br>
+`{{g}}`<br>
+`{{Otò/guw-bj`<br>
+`|otò                = Seychelles`<br>
+`|asia               = Flag of Seychelles.svg`<br>
+`|oxya               = Coat of Arms of the Republic of Seychelles.svg`<br>
+`|yɛɖiɖe             = Location Seychelles AU Africa.svg`<br>
+`|tatɔ́-tònɔ          = Victoria`<br>
+`|lɛdó               = 451`<br>
+`|gbɛtɔ́ sɔxa lɛ      = 84,000`<br>
+`|oxwe               = 2019`<br>
+`}}`<br>
+`'''Seychelles''' nyí otò ɖé to [[Aflika]], kpóɖɔ é tin to Oxù Inɖe tɔn ji. Victoria wɛ nyí tatɔ́-tònɔ etɔn. Ogbè tangan lɔ lɛ wɛ Creole-gbè, Glɛnsigbe, kpó Flansegbe kpó. Toxɔluɖuta ɖé wɛ é nyí, kpóɖɔ é tindó lokpó 115.`<br><br>
 
-==Hwenuxó otò lɔ tɔn==<br>
-Portugal ɖéanana Angola sɔ́n vivɔnu oxwe kanweko 15tɔ tɔn jɛ cɛncɛn oxwe kanweko 20tɔ tɔn. To hwenuena otò lɔ jɛ mɛɖekannu godó, tòhwan ɖé fɔ́n sɔ́n 1975 jɛ 2002. Cuba kpó kpikpli akɔta lɛ tɔn xe Soviet Union nyí nukɔntɔ ná kpó gɔalɔna tonuɖɔgbɛ́ xe to ganɖu, xe nɔ nyí yiylɔɖɔ People’s Movement for the Liberation of Angola (MPLA). South Africa gɔalɔna kpikpli gufɔntɔ lɔ, xe nɔ nyí yiylɔɖɔ National Union for the Total Independence of Angola (UNITA), kakajɛ vivɔnu kinklan sinmɛ agbasa tɔn. Ahwàn lɔ ɖoalɔte to hwenuena nukɔntɔ gufɔntɔ lɔ, xe nɔ nyí Jonas Savǐmbi, nyí xùxù godó.<br><br>
+`Seychelles kpó lokpó xe tin to xùwaji lɛ kpó, tayiɖi Madagascar kpó Mauritius kpó, yemɛkpó ná dótɛnmɛ kanlinmɔgbenu gbɔn osɛ́n dali, kpóɖɔ yé nyí akpaɖexwe ajɔ́ afanumɛ lɛ tɔn. Suhúgǎn gbɛtɔ́ lɛ tɔn wɛ nyí kúnkan afanumɛ xe nyí tuntunɖote lɛ tɔn, xe sɔxa yětɔn yì 90 to kanweko ji tòvi lɛ tɔn. Susu yětɔn sɔ wá sɔ́n ogán afanumɛ xe nɔ yinuwa xɛ tɔgbo yětɔn lɛ kpó kannyiylan kpó lɛ tɔn dè. Jonɔ vuɖe wɛ wá sɔ́n Europe, Chine kpó Inde kpó. Suhúgǎn gbɛtɔ́ lɛ tɔn wɛ nyí Katoliki Lomu tɔn lɛ, kpóɖɔ nuɖi gbɛtɔ́ 90 to kanweko ji wɛ tin to yé mɛ. Nuɖi gbɛtɔ́ 8 to kanweko ji wɛ nyí Plɔtɛstant lɛ.`<br><br>
 
-==Ayigba kpó lɛdó kpó otò lɔ tɔn==<br>
-Angola wɛ nyí otò ko-nukúnatɔ̀ntɔ xe klo húgǎn to ayihɔ́n mɛ. Angola tindó dógbó xɛ Namibia to xùwaji, Zambia to hwèzɛtɛn, Democratic Republic of the Congo to agewaji hwèzɛtɛn tɔn, Republic of the Congo gbɔn ayigba xe nyí kinklanɖovo Cabinda tɔn ji, kpóɖɔ xùwaji Oxù Atlantique tɔn to hwèyixɔ-waji.<br><br>
+`Lokpó kpó ayigba xe sɛkpɔ yé ɖevo lɛ kpó wɛ Zanzibar to hwèyixɔ-waji, Mauritius, Rodrigues, Agalega, kpó Réunion kpó to xùwaji, kpóɖɔ Comoros kpó Mayotte kpó to xùwaji-hwèyixɔ lɔ. Seychelles tindó nuɖi gbɛtɔ́ 86,525 xe nɔ nɔ̀ finɛ. Sɔxa exe wɛ hwè húgǎn to otò Aflika tɔn ɖékpókpé mɛ.`<br><br>
 
-==Ninɔmɛ aimɛ tɔn==<br>
-Maɖozɛnzɛn ninɔmɛ yozò tɔn Angola tɔn to xuto nyí 61 °F to avivɔ-hwenu kpóɖɔ 70 °F to alunlun mɛ. É tindó osaa awe, exe nyí ojlɛ alunlun tɔn sɔ́n Nuxwàsun jɛ Kónyàsun kpóɖɔ ojlɛ jikun tɔn xe yozò sɔ́n Abɔ̀xúsun jɛ Liɖosun.
-<br><br>
-==Nǔgbó lɛ gandó mɛxe nɔ nɔ̀ otò lɔ mɛ lɛ go==<br>
-``[[Wepo:Angola Map.jpg|thumb|Yɛɖiɖe otò Angola tɔn]]``<br>
-Angola tindó tòmɛnu 25,789,0245 to 2014.
-<br><br>
-==Alodlɛndónù lɛ==<br>
-``<references/>``
-<br><br>
-{{Aflika}}<br>
+`==Hwenuxó otò lɔ tɔn==`<br>
+`É nyí linlɛn ɖɔ tɔjihun-kùntɔ Arab tɔn lɛ mɔ lokpó lɔ lɛ to tintan hwenu to oxwe kanweko 7tɔ mɛ. Dodinnanutɔ Portugal-nu Vasco ɖa Ga mɔ lokpó lɔ lɛ to 1502, bo ylɔ yé ɖɔ Mɛmɛsunnu Atɔ̀n (to Portugal-gbè mɛ: Tres Irmãos), cigbǎ é ma dla lokpó lɔ lɛ kpɔ́n gba. British East India Company dla lokpó lɔ lɛ kpɔ́n, cigbǎ yé ma saxwé dó finɛ.`<br><br>
 
-``[[Adà:Aflika]]``<br>
-``[[Adà:Otò]]``
+`==Ayigba kpó lɛdó kpó otò lɔ tɔn==`<br>
+`Seychelles tin to agewaji hwèzɛtɛn Madagascar tɔn, kpóɖɔ é tin to nuɖi kilomɛtlu 1,600 dó hwèzɛtɛn Kenya tɔn. Omɛ lɛ nɔ saba ɖɔ ɖɔ sɔxa lokpó lɛ tɔn nyí 115 cigbǎ owě osɛ́n tɔn Seychelles tɔn ɖɔ ɖɔ é nyí 155. `<br><br>
+
+`Sɔgbe xɛ togán Nauru tɔn, Seychelles wɛ nyí akɔta cinɛnɛtɔ xe tin to owù mɛ húgǎn ná singigɔ ninɔmɛ aimɛ tɔn ɖyɔ́ wutu. `<br><br>
+
+`Ɖélɛ to agbegbe Seychelles tɔn lɛ mɛ wɛ: Anse Boileau, Takamaka kpó Cote D’Or kpó.`<br><br>
+
+`==Agbegbe anaɖenanu tɔn lɛ==`<br>
+`Seychelles nyí mimá dó agbegbe anaɖenanu tɔn koatɔ́n mɛ. Agbegbe anaɖenanu tɔn cinatɔ̀n to exelɛ mɛ wɛ tatɔ́-tònɔ Seychelles tɔn. Yé nɔ nyí yiylɔɖɔ Victoria Ɖaxo lɔ. Agbegbe anaɖenanu tɔn 14 ɖevo lɛ nyí kpinkpɔnhlan tayiɖi gbétatò lokpó tangan Mahé tɔn. Agbegbe awe tin to Praslin ji kpó agbegbe ɖokpó to La Digue ji kpó, kpóɖɔ yé sɔ bɛ lokpó kpɛvikpɛvi xe sɛkpɔ yé lɛ hɛn. Lokpó gbonu tɔn lɛ ma nɔ nyí kpinkpɔnhlan tayiɖi akpaɖexwe agbegbe ɖékpókpé tɔn gba.`<br><br>
+
+`==Ninɔmɛ akwɛ́zinzan tɔn==`<br>
+`To ojlɛ glelilɛ tɔn, kinamɔni, vanilla, kpó agɔnkɛ kpó wɛ nyí sisà hlan tògodó. To 1960 lɛ, nuɖi gbɛtɔ́ 33 to kanweko ji azɔ́nwatɔ lɔ lɛ tɔn wɛ nɔ wazɔ́n to ogle lɛ mɛ, kpóɖɔ gbɛtɔ́ 20 to kanweko ji wɛ nɔ wazɔ́n ná ganɖuɖu. To 1971, to hwenuena Agahun-Glintɛn Ɖaxo Seychelles tɔn xùn, gbejizɔnlin saɖiɖi tɔn lɛzun ajɔ́ sinsinnyɛ ɖé.`<br><br>
+
+`==Ogbé lɛ kpó kanlin lɛ kpó==`<br>
+`Tayiɖi lɛdó lokpó xe ma lodó susu lɛ tɔn, Seychelles hɛn kanlin kpó ogbé wunmɛ voovo lɛ kpó bu to hwenuena gbɛtɔ́ lɛ cɛcɛ wá. Hɛnbu exe bɛ suhúgǎn oklò ɖaxo xe wá sɔ́n lokpó osé tɔn ji lɛ tɔn gbigbà hɛn.`<br><br>
+
+`==Alodlɛndónù lɛ==`<br>
+`<references/>`<br><br>
+
+`{{Aflika}}`<br><br>
+
+`[[Adà:Aflika]]`<br>
+`[[Adà:Otò]]`<br>
