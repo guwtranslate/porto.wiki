@@ -1,25 +1,24 @@
-`alọvi`
-
+`awhànfuntọ`
 
 `== {{langue|guw}} ==`
 `=== {{S|étymologie}} ===`
 `: {{ébauche-étym|guw}}`
 
 `=== {{S|nom|guw}} ===`
-`'''alọvi''' {{pron||guw}}`
-`# [[doigt#fr|Doigt]].`
-`#* {{exemple|N'do alọkẹ dó '''alọvi''' go na asi ṣie.|sens=J'ai mis une bague au doigt pour ma femme.|lang=guw}}`
+`'''awhànfuntọ''' {{pron||guw}}`
+`# [[soldat#fr|Soldat]].`
+`#* {{exemple|Ogangbakun nọ basi hihọ́na ota '''awhànfuntọ''' tọn po apọ̀n etọn po.|sens=Un casque protégeait la tête et le cerveau du soldat.|lang=guw}}`
 
 `=== {{S|prononciation}} ===`
 `{{ébauche-pron|guw}}`
 
 `=== Formes alternatives ===`
-`* {{lien|alɔvi|guw}}`
+`* {{lien|ahwànfuntɔ|guw}}`
 
 `=== {{S|références}} ===`
-`*{{Source-wikt|guw|alọvi|}}`
-
-`{{clé de tri|alọvi}}`
+`*{{Source-wikt|guw|awhànfuntọ|}}`
+ 
+`{{clé de tri|awhanfuntọ}}`
 
 
 
