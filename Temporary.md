@@ -1,51 +1,54 @@
-`anọ́`
+`amì-vẹẹ`
+
 
 `== {{langue|guw}} ==`
 `=== {{S|étymologie}} ===`
 `: {{ébauche-étym|guw}}`
 
 `=== {{S|nom|guw}} ===`
-`'''anọ́''' {{pron||guw}}`
-`# [[sein#fr|Sein]].`
-`#* {{exemple|E kú to 2009 to whenue e ko diahi hẹ kansẹẹ '''anọ́''' tọn na owhe ao godo.|sens=Elle a succombé après dix ans de lutte contre le cancer du sein en 2009.|lang=guw}}`
+`'''amì-vẹẹ''' {{pron||guw}}`
+`# [[huile de palme#fr|Huile de palme]].`
+`#* {{exemple|E nọ zinzọnlin yì ahi nado họ̀ '''amì-vẹẹ''' panu dopo.|sens=Elle s'est rendue sur les marchés locaux pour acheter une boîte d'huile de palme.|lang=guw}}`
 
 `=== {{S|prononciation}} ===`
 `{{ébauche-pron|guw}}`
 
 `=== Formes alternatives ===`
-`* {{lien|anɔ́|guw}}`
+`* {{lien|amì-vɛɛ|guw}}`
 
 `=== {{S|références}} ===`
-`*{{Source-wikt|guw|anọ́|}}`
+`*{{Source-wikt|guw|amì-vẹẹ|}}`
 
-`{{clé de tri|anọ}}`
+`{{clé de tri|ami-vẹẹ}}`
+
 
 
 ***
-`anọ́bẹ́nu`
+`alọwle`
 
 `== {{langue|guw}} ==`
 `=== {{S|étymologie}} ===`
 `: {{ébauche-étym|guw}}`
 
 `=== {{S|nom|guw}} ===`
-`'''anọ́bẹ́nu''' {{pron||guw}}`
-`# [[soutien-gorge#fr|Soutien-gorge]].`
-`#* {{exemple|Nẹmu wẹ yin akuẹ '''anọ́bẹ́nu''' de tọn?|sens=Combien coûte un soutien-gorge ?|lang=guw}}`
+`'''alọwle''' {{pron||guw}}`
+`# [[mariage#fr|Mariage]].`
+`#* {{exemple|Mẹsusu wẹ na yigbe dọ '''alọwle''' yetọn ma vò sọn nuhahun lẹ si mlẹnmlẹn gba.|sens=La plupart des gens admettraient que leur mariage ne s’est pas déroulé sans défis.|lang=guw}}`
 
 `=== {{S|prononciation}} ===`
 `{{ébauche-pron|guw}}`
 
 `=== Formes alternatives ===`
-`* {{lien|anɔ́bɛ́nu|guw}}`
+`* {{lien|alɔwle|guw}}`
 
 `=== {{S|références}} ===`
-`*{{Source-wikt|guw|anọ́bẹ́nu|}}`
+`*{{Source-wikt|guw|alọwle|}}`
 
-`{{clé de tri|anọbẹnu}}`
+`{{clé de tri|alọwle}}`
+
 
 ***
-`anọ́sin`
+`alọvi pẹvi`
 
 
 `== {{langue|guw}} ==`
@@ -53,40 +56,41 @@
 `: {{ébauche-étym|guw}}`
 
 `=== {{S|nom|guw}} ===`
-`'''anọ́sin''' {{pron||guw}}`
-`# [[lait#fr|Lait]].`
-`#* {{exemple|Viyẹyẹ de he tindo agbasalilo nọ tindo ojlo vẹkuvẹku na '''anọ́sin'''.|sens=Un bébé en bonne santé aspire instinctivement au lait.|lang=guw}}`
+`'''alọvi pẹvi''' {{pron||guw}}`
+`# [[auriculaire#fr|Auriculaire]].`
+`#* {{exemple|'''Alọvi pẹvi''' ṣie na tli hugan alinkàn otọ́ ṣie tọn.|sens=Mon petit doigt sera plus épais que les hanches de mon père.|lang=guw}}`
 
 `=== {{S|prononciation}} ===`
 `{{ébauche-pron|guw}}`
 
 `=== Formes alternatives ===`
-`* {{lien|anɔ́sin|guw}}`
+`* {{lien|alɔvi kpɛvi|guw}}`
 
 `=== {{S|références}} ===`
-`*{{Source-wikt|guw|anọ́sin|}}`
+`*{{Source-wikt|guw|alọvi pẹvi|}}`
 
-`{{clé de tri|anọsin}}`
+`{{clé de tri|alọvi pẹvi}}`
+
 
 ***
-`anọ́sin mimlin`
+`alọvi alọkẹ tọn`
 
 `== {{langue|guw}} ==`
 `=== {{S|étymologie}} ===`
 `: {{ébauche-étym|guw}}`
 
 `=== {{S|nom|guw}} ===`
-`'''anọ́sin mimlin''' {{pron||guw}}`
-`# [[fromage#fr|Fromage]].`
-`#* {{exemple|Limu anọ́sin tọn po '''anọ́sin mimlin''' lẹ po sọgan ko tin to tafo ji.|sens=Le beurre et le fromage à pâte dure seraient probablement sur la table.|lang=guw}}`
+`'''alọvi alọkẹ tọn''' {{pron||guw}}`
+`# [[annulaire#fr|Annulaire]].`
+`#* {{exemple|Yẹn do alọkẹ do '''alọvi alọkẹ tọn''' etọn go.|sens=J'ai mis la bague à son annulaire.|lang=guw}}`
 
 `=== {{S|prononciation}} ===`
 `{{ébauche-pron|guw}}`
 
 `=== Formes alternatives ===`
-`* {{lien|anɔ́sin mimlin|guw}}`
+`* {{lien|alɔvi alɔkɛ tɔn|guw}}`
 
 `=== {{S|références}} ===`
-`*{{Source-wikt|guw|anọ́sin mimlin|}}`
+`*{{Source-wikt|guw|alọvi alọkẹ tọn|}}`
 
-`{{clé de tri|anọ‌sin mimlin}}`
+`{{clé de tri|alọvi alọkẹ tọn}}`
