@@ -1,4 +1,4 @@
-`amì-vẹẹ`
+`alọvi`
 
 
 `== {{langue|guw}} ==`
@@ -6,49 +6,50 @@
 `: {{ébauche-étym|guw}}`
 
 `=== {{S|nom|guw}} ===`
-`'''amì-vẹẹ''' {{pron||guw}}`
-`# [[huile de palme#fr|Huile de palme]].`
-`#* {{exemple|E nọ zinzọnlin yì ahi nado họ̀ '''amì-vẹẹ''' panu dopo.|sens=Elle s'est rendue sur les marchés locaux pour acheter une boîte d'huile de palme.|lang=guw}}`
+`'''alọvi''' {{pron||guw}}`
+`# [[doigt#fr|Doigt]].`
+`#* {{exemple|N'do alọkẹ dó '''alọvi''' go na asi ṣie.|sens=J'ai mis une bague au doigt pour ma femme.|lang=guw}}`
 
 `=== {{S|prononciation}} ===`
 `{{ébauche-pron|guw}}`
 
 `=== Formes alternatives ===`
-`* {{lien|amì-vɛɛ|guw}}`
+`* {{lien|alɔvi|guw}}`
 
 `=== {{S|références}} ===`
-`*{{Source-wikt|guw|amì-vẹẹ|}}`
+`*{{Source-wikt|guw|alọvi|}}`
 
-`{{clé de tri|ami-vẹẹ}}`
+`{{clé de tri|alọvi}}`
 
 
 
 ***
-`alọwle`
+`alọsu`
 
 `== {{langue|guw}} ==`
 `=== {{S|étymologie}} ===`
 `: {{ébauche-étym|guw}}`
 
 `=== {{S|nom|guw}} ===`
-`'''alọwle''' {{pron||guw}}`
-`# [[mariage#fr|Mariage]].`
-`#* {{exemple|Mẹsusu wẹ na yigbe dọ '''alọwle''' yetọn ma vò sọn nuhahun lẹ si mlẹnmlẹn gba.|sens=La plupart des gens admettraient que leur mariage ne s’est pas déroulé sans défis.|lang=guw}}`
+`'''alọsu''' {{pron||guw}}`
+`# [[pouce#fr|Pouce]].`
+
+`#* {{exemple|E do '''alọsu''' etọn hia ẹ.|sens=Il lui montra sa pouce.|lang=guw}}`
 
 `=== {{S|prononciation}} ===`
 `{{ébauche-pron|guw}}`
 
 `=== Formes alternatives ===`
-`* {{lien|alɔwle|guw}}`
+`* {{lien|alɔsu|guw}}`
 
 `=== {{S|références}} ===`
-`*{{Source-wikt|guw|alọwle|}}`
+`*{{Source-wikt|guw|alọsu|}}`
 
-`{{clé de tri|alọwle}}`
+`{{clé de tri|alọsu}}`
 
 
 ***
-`alọvi pẹvi`
+`alọnuwe`
 
 
 `== {{langue|guw}} ==`
@@ -56,41 +57,42 @@
 `: {{ébauche-étym|guw}}`
 
 `=== {{S|nom|guw}} ===`
-`'''alọvi pẹvi''' {{pron||guw}}`
-`# [[auriculaire#fr|Auriculaire]].`
-`#* {{exemple|'''Alọvi pẹvi''' ṣie na tli hugan alinkàn otọ́ ṣie tọn.|sens=Mon petit doigt sera plus épais que les hanches de mon père.|lang=guw}}`
+`'''alọnuwe''' {{pron||guw}}`
+`# [[brochure#fr|Brochure]].`
+`#* {{exemple|Dlapọn nado yí '''alọnuwe''' lọ na ẹn yin bibasi ganji.|sens=La visite pour remettre la brochure s'est bien déroulée.|lang=guw}}`
 
 `=== {{S|prononciation}} ===`
 `{{ébauche-pron|guw}}`
 
 `=== Formes alternatives ===`
-`* {{lien|alɔvi kpɛvi|guw}}`
+`* {{lien|alɔnuwe|guw}}`
 
 `=== {{S|références}} ===`
-`*{{Source-wikt|guw|alọvi pẹvi|}}`
+`*{{Source-wikt|guw|alọnuwe|}}`
 
-`{{clé de tri|alọvi pẹvi}}`
+`{{clé de tri|alọnuwe}}`
+
 
 
 ***
-`alọvi alọkẹ tọn`
+`alọpáhomẹ`
 
 `== {{langue|guw}} ==`
 `=== {{S|étymologie}} ===`
 `: {{ébauche-étym|guw}}`
 
 `=== {{S|nom|guw}} ===`
-`'''alọvi alọkẹ tọn''' {{pron||guw}}`
-`# [[annulaire#fr|Annulaire]].`
-`#* {{exemple|Yẹn do alọkẹ do '''alọvi alọkẹ tọn''' etọn go.|sens=J'ai mis la bague à son annulaire.|lang=guw}}`
+`'''alọpáhomẹ''' {{pron||guw}}`
+`# [[paume#fr|Paume]].`
+`#* {{exemple|E do '''alọpáhomẹ''' etọn hia ẹ.|sens=Il lui montra sa paume.|lang=guw}}`
 
 `=== {{S|prononciation}} ===`
 `{{ébauche-pron|guw}}`
 
 `=== Formes alternatives ===`
-`* {{lien|alɔvi alɔkɛ tɔn|guw}}`
+`* {{lien|alɔkpáxomɛ|guw}}`
 
 `=== {{S|références}} ===`
-`*{{Source-wikt|guw|alọvi alọkẹ tọn|}}`
+`*{{Source-wikt|guw|alọpáhomẹ|}}`
 
-`{{clé de tri|alọvi alọkẹ tọn}}`
+`{{clé de tri|alọpahomẹ}}`
