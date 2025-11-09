@@ -1,90 +1,44 @@
-Kojo Dadson
+Evans Hunter
 <br><br>
 [fr.wikipedia.org](https://fr.wikipedia.org/)
+***
 
 `{{en cours}}`<br>
-`'''Emmanuel Kojo Dadson''', né en 1953 et mort le 9 février 2021 à [[Accra]], est un acteur, réalisateur, producteur et musicien [[Ghana|ghanéen]]. Figure majeure du cinéma et de la télévision au Ghana, il est notamment connu pour son rôle dans la série ''[[Home Sweet Home (Ghanaian TV series)|Home Sweet Home]]''<ref name=":0">{{Lien web`
-`|url=https://www.graphic.com.gh/entertainment/showbiz-news/actor-kojo-dadson-passes-on.html`<br>
-`|titre=Actor Kojo Dadson passes on`<br>
-`|site=Graphic Online`<br>
-`|date=10 février 2021`<br>
-`|consulté le=7 novembre 2025`<br>
-`}}</ref>.`<br>
+`'''Evans Nii Oma Hunter''', mort le 4 juin 2013, est un acteur, réalisateur, producteur et écrivain ghanéen. Il a joué un rôle déterminant dans le développement de l'industrie cinématographique et théâtrale locale au [[Ghana]]<ref>{{Lien web |url=https://www.graphic.com.gh/entertainment/showbiz-news/tributes-flow-for-evans-hunter.html |titre=Tributes flow for Evans Hunter |site=Graphic Online |consulté le=7 novembre 2025}}</ref>.`<br><br>
 
 `== Biographie ==`<br>
-`Kojo Dadson grandit dans un environnement favorable aux arts, où il développe un intérêt précoce pour le jeu dramatique. Il passe une partie de son enfance à [[Accra]], puis poursuit sa scolarité au Royaume-Uni, à Grenville College, où il participe à des activités théâtrales scolaires<ref>{{Lien web`<br>
-`|url=https://www.ghlinks.com.gh/emmanuel-kojo-dadson-biography/`<br>
-`|titre=Emmanuel Kojo Dadson Biography`<br>
-`|site=GhLinks`<br>
-`|date=10 février 2021`<br>
-`|consulté le=7 novembre 2025`<br>
-`}}</ref>. Par la suite, il rentre au Ghana et s’engage pleinement dans le cinéma et la télévision.`<br>
+`=== Jeunesse et débuts ===`<br>
+`Evans Nii Oma Hunter est né dans la région du [[Grand Accra]], capitale du [[Ghana]]. Dès son plus jeune âge, il a développé une passion pour les arts de la scène. Pendant les années 1960, période marquée par une effervescence culturelle au Ghana, il s'est immergé dans le théâtre local, ce qui a façonné sa vocation et posé les bases de sa carrière future dans l'industrie théâtrale et cinématographique<ref name=":0">{{Lien web |url=https://www.modernghana.com/entertainment/22535/evans-hunter-goes-home-today.html |titre=Evans Hunter to be buried on August 3 |site=Modern Ghana |date=2013 |consulté le=7 novembre 2025}}</ref>.`<br><br>
 
-`== Carrière ==`<br>
-`Kojo Dadson se fait connaître du grand public à partir des années 1990 et 2000 grâce à ses rôles tant comiques que dramatiques. Il devient une figure familière de la télévision ghanéenne à travers des séries populaires telles que ''[[Home Sweet Home (Ghanaian TV series)|Home Sweet Home]]'', où son interprétation du rôle paternel marque durablement les spectateurs<ref>{{Lien web`<br>
-`|url=https://www.myjoyonline.com/home-sweet-home-star-kojo-dadson-dies-2-weeks-after-his-wifes-death/`<br>
-`|titre=Home Sweet Home star Kojo Dadson dies 2 weeks after his wife's death`<br>
-`|site=MyJoyOnline`<br>
-`|date=10 février 2021`<br>
-`|consulté le=7 novembre 2025`<br>
-`}}</ref>. Il apparaît également dans ''[[Sun City (TV series)|Sun City]]'', ''Run Baby Run'', ''Elmina'' et plusieurs films locaux.`<br>
+`=== Carrière ===`<br>
+`Evans Nii Oma Hunter a été président du [[Ghana Actors Guild]] (GAG) de 1989 à 1996. Il a également fondé et dirigé l'[[Audience Awareness Artistic Organisation]], une structure dédiée à la production de pièces de théâtre et à la sensibilisation du public aux arts<ref name="Film">{{Lien web |url=https://www.peacefmonline.com/pages/showbiz/movies/201307/169003.php |titre=Actor Evans Oma Hunter To Be Buried August 3 |site=Peace FM Online |date=15 juillet 2013 |consulté le=7 novembre 2025}}</ref>.`<br><br>
 
-`En parallèle à son activité d’acteur, il réalise et produit certaines œuvres audiovisuelles, contribuant à l’essor de la production télévisuelle au Ghana<ref name=":1">{{Lien web`
-`|url=https://3news.com/recovering-from-stroke-the-story-of-veteran-actor-kojo-dadson-video/`<br>
-`|titre=Recovering from stroke: The story of veteran actor Kojo Dadson`<br>
-`|auteur=Isaac Essel`<br>
-`|site=3News`<br>
-`|date=3 juin 2020`<br>
-`|consulté le=7 novembre 2025`<br>
-`}}</ref>.`<br><br>
+`En 1983, il a incarné le personnage d'Addey dans la comédie dramatique ''Kukurantumi'', réalisée par [[King Ampaw]]. En 1988, il a joué Rashid dans le drame ''Testament'', réalisé par [[John Akomfrah]]. Parmi ses autres rôles notables, on retrouve celui de Francis Essien dans ''[[Heritage Africa]]'' (1989) de [[Kwaw Ansah]] et celui de Kokuroko dans la comédie ''[[No Time To Die]]'' (2006) de King Ampaw<ref>{{Lien web |url=https://www.modernghana.com/entertainment/22480/tributes-flow-for-evans-hunter.html |titre=Tributes flow for Evans Hunter |site=Modern Ghana |consulté le=7 novembre 2025}}</ref><ref>{{Lien web |url=https://www.peacefmonline.com/pages/showbiz/movies/201307/169003.php |titre=Actor Evans Oma Hunter To Be Buried August 3 |site=Peace FM Online |consulté le=7 novembre 2025}}</ref>.`<br>
 
-`=== Filmographie sélective ===`
-`* ''[[Love Brewed in the African Pot]]''`<br>
-`* ''[[Run Baby Run (2012 film)|Run Baby Run]]'' (2007)`<br>
-`* ''[[Home Sweet Home (Ghanaian TV series)|Home Sweet Home]]''`<br>
-`* ''[[Sun City (TV series)|Sun City]]'' (2003-2005)`<br>
-`* ''Elmina'' (2010)`<br>
-`* ''Doctor Love'' (2012)`<br>
+`=== Contributions et héritage ===`<br>
+`Outre ses performances, Evans Hunter s'est distingué comme mentor et leader dans la communauté artistique ghanéenne. Pendant son mandat à la tête du Ghana Actors Guild, il a contribué à la promotion des intérêts des acteurs et des arts créatifs au Ghana. Il a souvent financé ses projets de manière indépendante, incarnant sa philosophie selon laquelle « le ciel aide ceux qui s’aident eux-mêmes ». Son décès en 2013 a marqué une grande perte pour le milieu artistique ghanéen, mais son héritage continue d'inspirer de nouvelles générations<ref name=":0" />.`<br><br>
 
-`== Influence et contribution ==`<br>
-`Kojo Dadson est considéré comme l’une des figures qui ont contribué à élever les standards de la production télévisuelle au Ghana. Son style de jeu, alliant humour et expressivité, a marqué une génération de téléspectateurs et inspiré de nombreux acteurs émergents<ref>{{Lien web`
-`|url=https://www.ghanaweb.com/GhanaHomePage/entertainment/Kojo-Dadson-bounces-back-as-a-musician-691058`<br>
-`|titre=Kojo Dadson bounces back as a musician`<br>
-`|site=GhanaWeb`<br>
-`|date=8 octobre 2018`<br>
-`|consulté le=7 novembre 2025`<br>
-`|langue=en`<br>
-`}}</ref>.`<br><br>
-
-`== Distinctions ==`<br>
-`Il reçoit un prix honorifique lors des Ghana Actors and Entertainers Awards (GAEA) pour l’ensemble de sa carrière, en même temps que d’autres personnalités du cinéma ghanéen, dont [[Grace Omaboe]]<ref>{{Lien web`
-`|url=https://www.graphic.com.gh/entertainment/showbiz-news/grace-omaboe-kojo-dadson-honoured-by-gaea.html`<br>
-`|titre=Grace Omaboe, Kojo Dadson honoured by GAEA`<br>
-`|site=Graphic Online`<br>
-`|consulté le=7 novembre 2025`<br>
-`<br>}}</ref>.`<br>
-
-`== Problèmes de santé ==`<br>
-`En 2012, Kojo Dadson est victime d’un accident vasculaire cérébral sur un plateau de tournage, ce qui affecte durablement sa mobilité et son élocution<ref name=":1"/>. Durant sa convalescence, il se tourne davantage vers la musique, enregistrant plusieurs chansons à domicile<ref>{{Lien web`
-`|url=https://www.ghanaweb.com/GhanaHomePage/entertainment/Veteran-actor-Kojo-Dadson-makes-first-public-appearance-after-stroke-544305`<br>
-`|titre=Veteran actor Kojo Dadson makes first public appearance after stroke`<br>
-`|site=GhanaWeb`<br>
-`|date=4 juin 2017`<br>
-`|consulté le=7 novembre 2025`<br>
-`<br>}}</ref>.`<br>
-
-`== Mort ==`<br>
-`Kojo Dadson meurt le 9 février 2021 à l’[[Hôpital universitaire de Korle-Bu]] à Accra, alors qu’il recevait une dialyse pour des complications rénales. Son décès survient deux semaines après celui de son épouse, ce qui suscite une forte émotion dans le milieu artistique ghanéen<ref name=":0"/>{{,}}<ref name=":1"/>.`<br><br>
+`== Filmographie ==`<br>
+`* ''Kukurantumi'' (1983) : Addey`<br>
+`* ''Nana Akoto'' (1985)`<br>
+`* ''Ama''`<br>
+`* ''The Fortune Island''`<br>
+`* ''Testament'' (1988) : Rashid`<br>
+`* ''[[Heritage Africa]]'' (1989) : Francis Essien`<br>
+`* ''No Time To Die (2006)'' (2006) : Kokuroko`<br>
 
 `== Notes et références ==`<br>
-`{{Références}}`<br>
+`{{Références}}`<br><br>
 
 `== Liens externes ==`<br>
-`* {{IMDb name|1848499}}`<br>
+`* {{IMDb name|0402806}}`<br><br>
 
-`{{DEFAULTSORT:Dadson, Kojo}}`<br>
+`{{Autorité}}`<br>
+`{{DEFAULTSORT:Hunter, Evans}}`<br>
 `[[Catégorie:Acteur ghanéen]]`<br>
-`[[Catégorie:Naissance en 1953]]`<br>
-`[[Catégorie:Décès en février 2021]]`<br>
-`[[Catégorie:Décès à Accra]]`<br>
-`[[Catégorie:Cinéma ghanéen]]`<br>
+`[[Catégorie:Réalisateur ghanéen]]`<br>
+`[[Catégorie:Producteur ghanéen]]`<br>
+`[[Catégorie:Écrivain ghanéen]]`<br>
+`[[Catégorie:Décès en juin 2013]]`<br>
+`[[Catégorie:Naissance au Ghana]]`<br>
+`[[Catégorie:Acteur du XXe siècle]]`
