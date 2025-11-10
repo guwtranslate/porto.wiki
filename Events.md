@@ -26,8 +26,6 @@ FNF<br><br>
 `==Endorsement from ~~~==`<br>
 `Je soutiens ce projet car il contribue à préserver et à valoriser notre patrimoine culturel. Documenter le folklore et les histoires des femmes locales contribuera à transmettre notre mémoire collective aux générations futures. ~~~~`<br><br>
 
-`==Endorsement from ~~~==`<br>
-`Ce projet encourage la participation active des femmes. Il crée un espace où chacun peut apprendre, partager et collaborer pour enrichir Wikipédia. ~~~~`<br><br>
 
 `==Endorsement from ~~~==`<br>
 `J'apprécie particulièrement l'approche de formation et d'accompagnement proposée. Il permettra aux participants d’acquérir des compétences numériques utiles. ~~~~`<br><br>
