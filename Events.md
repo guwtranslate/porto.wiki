@@ -24,10 +24,6 @@ FNF<br><br>
 
 
 `==Endorsement from ~~~==`<br>
-`Je soutiens cette proposition car elle met en valeur les femmes et leurs histoires. Il représente un véritable pas vers l’égalité des savoirs, en permettant aux voix féminines d’être plus visibles et reconnues. ~~~~`<br><br>
-
-
-`==Endorsement from ~~~==`<br>
 `Je soutiens ce projet car il contribue à préserver et à valoriser notre patrimoine culturel. Documenter le folklore et les histoires des femmes locales contribuera à transmettre notre mémoire collective aux générations futures. ~~~~`<br><br>
 
 `==Endorsement from ~~~==`<br>
@@ -42,9 +38,6 @@ https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Ra
 `Wiktionnnaire`<br><br>
 ***
 
-
-`== Endorsement from ~~~==`<br>
-`La proposition d’organiser des ateliers de formation sur le Wiktionnaire pour les Wiki-Advocates Bénin est essentielle, car elle favorise l’inclusion et la diversité au sein du Wiktionnaire français et du Wiktionnaire gun-gbe. Cela contribue à donner plus de place aux langues sous-représentées, qui méritent également d’être documentées et reconnues. ~~~~`<br><br>
 
 `== Endorsement from ~~~==`<br>
 `L'ajout des mots gun-gbe et aja-gbe au Wiktionnaire français et au Wiktionnaire Gun-Gbe représente une avancée importante pour la diversité linguistique dans les projets Wikimédia. Cette initiative s'aligne clairement sur la Stratégie du Mouvement, qui vise à promouvoir l'inclusion et la représentation équitable de tous les groupes linguistiques. ~~~~`<br><br>
