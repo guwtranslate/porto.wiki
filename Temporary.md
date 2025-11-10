@@ -2,6 +2,7 @@
 fr.wiktionary.org
 ***
 
+`{{en construction}}`<br>
 `== {{langue|guw}} ==`<br>
 `=== {{S|étymologie}} ===`<br>
 `: {{ébauche-étym|guw}}`<br><br>
