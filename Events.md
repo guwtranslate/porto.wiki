@@ -46,7 +46,4 @@ https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Ra
 `Je soutiens ce projet car il renforce la capacité des participants à documenter leur propre langue. ~~~~`<br><br>
 
 `== Endorsement from ~~~==`<br>
-`Ce projet favorise la transmission des savoirs linguistiques intergénérationnels. Il crée un espace où les locuteurs natifs peuvent collaborer pour enrichir les ressources pédagogiques accessibles à tous. ~~~~`<br><br>
-
-`== Endorsement from ~~~==`<br>
-`J'apprécie particulièrement la dimension communautaire de cette proposition. Il encourage la création d'un réseau local d'éditeurs engagés dans la documentation, la traduction et la préservation de l'ajagbe et du gungbe. ~~~~`
+`Ce projet favorise la transmission des savoirs linguistiques intergénérationnels. Il crée un espace où les locuteurs natifs peuvent collaborer pour enrichir les ressources pédagogiques accessibles à tous. ~~~~`
