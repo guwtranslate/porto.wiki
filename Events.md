@@ -21,8 +21,7 @@ Christypossou<br>
 Moufid24<br>
 
 FNF<br><br>
-`==Endorsement from ~~~==`<br>
-`J'approuve ce projet car il repose sur un fort engagement communautaire. L'utilisation de réseaux, de langues et de ressources locales rend cette initiative inclusive, accessible et véritablement percutante. Ce sera un projet bénéfique et durable pour la communauté. ~~~~`<br><br>
+
 
 `==Endorsement from ~~~==`<br>
 `Je soutiens cette proposition car elle met en valeur les femmes et leurs histoires. Il représente un véritable pas vers l’égalité des savoirs, en permettant aux voix féminines d’être plus visibles et reconnues. ~~~~`<br><br>
@@ -42,8 +41,7 @@ https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Ra
 <br><br>
 `Wiktionnnaire`<br><br>
 ***
-`== Endorsement from ~~~==`<br>
-`Je vois un grand potentiel dans cette proposition pour inspirer des initiatives similaires dans d’autres communautés linguistiques. Il encourage un effort collectif pour enrichir le Wiktionnaire avec des ressources variées et des perspectives linguistiques diverses, ce qui renforcera la visibilité et la valeur des langues locales. ~~~~`<br><br>
+
 
 `== Endorsement from ~~~==`<br>
 `La proposition d’organiser des ateliers de formation sur le Wiktionnaire pour les Wiki-Advocates Bénin est essentielle, car elle favorise l’inclusion et la diversité au sein du Wiktionnaire français et du Wiktionnaire gun-gbe. Cela contribue à donner plus de place aux langues sous-représentées, qui méritent également d’être documentées et reconnues. ~~~~`<br><br>
