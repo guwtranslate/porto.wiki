@@ -1,7 +1,7 @@
 https://meta.wikimedia.org/wiki/Event:Ateliers_SheSaid_2025_%C3%A0_Porto-Novo
 
 
-
+https://is.gd/shesaid25
 
 
 
