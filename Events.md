@@ -23,10 +23,8 @@ Moufid24<br>
 FNF<br><br>
 
 
-
-
 `==Endorsement from ~~~==`<br>
-`J'apprécie particulièrement l'approche de formation et d'accompagnement proposée. Il permettra aux participants d’acquérir des compétences numériques utiles. ~~~~`<br><br>
+`Les objectifs, les stratégies, le budget et les résultats visés dans cette proposition s’harmonisent parfaitement. ~~~~`<br><br>
 ***
 
 https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Rapid_Fund/Ateliers_d%27%C3%A9dition_de_Wiktionnaire_%C3%A0_Porto-Novo_2026_(ID:_23632387)
@@ -37,7 +35,4 @@ https://meta.wikimedia.org/wiki/Grants_talk:Programs/Wikimedia_Community_Fund/Ra
 
 
 `== Endorsement from ~~~==`<br>
-`Je soutiens ce projet car il renforce la capacité des participants à documenter leur propre langue. ~~~~`<br><br>
-
-`== Endorsement from ~~~==`<br>
-`Ce projet favorise la transmission des savoirs linguistiques intergénérationnels. Il crée un espace où les locuteurs natifs peuvent collaborer pour enrichir les ressources pédagogiques accessibles à tous. ~~~~`
+`Cette proposition présente une bonne cohérence entre ses objectifs, ses stratégies, son budget et les résultats attendus. ~~~~`<br>
