@@ -24,3 +24,50 @@
 `[[Adà:Mẹhe yin jiji to 1981 lẹ]]`<br><br>
 
 ***
+
+`Alima Mahama`<br><br>
+
+`{{ébauche}}`<br>
+`[[Fichier:Her Excellency Alima Mahama (Hajia).jpg|vignette|Alima Mahama]]`
+`'''{{w}}''', née le 17 novembre 1957, est une avocate et femme politique ghanéenne. Elle a été ministre des Affaires féminines et des enfants de janvier 2005 à janvier 2009 sous le mandat du président John Kufuor. `<br><br>
+
+`==Citations==`<br>
+`{{citation|citation= Je suis enthousiaste à l’idée de m’associer à l’Alliance pour aider à créer un marché pour les technologies de cuisson propre ici au Ghana et améliorer la vie des millions de personnes touchées par la pollution de l’air domestique. J’ai constaté de première main les conséquences de la cuisson sur des feux ouverts et des poêles très polluants. Nous devons régler ce problème pour sauver des vies, protéger l’environnement et autonomiser les femmes au Ghana et dans le monde.}}`<br>
+`{{Réf Article`<br>
+ `| titre = Hon. Hajia Alima Mahama of Ghana Joins Leadership Council of the Global Alliance for Clean Cookstoves`<br>
+ `| auteur = Clean Cooking Alliance`<br>
+ `| publication = cleancooking.org`<br>
+ `| date = 29 novembre 2017`<br>
+ `| page = url`<br>
+ `| langue = en`<br>
+ `| url = https://cleancooking.org/news/11-29-2017-hon-hajia-alima-mahama-of-ghana-joins-leadership-council-of-the-global-alliance-for-clean-cookstoves/`<br>
+`}}`<br><br>
+
+`{{citation|citation= Je suis optimiste quant à un bond dans le développement humain de notre pays, si l’élan généré est maintenu et amplifié.}}`<br>
+`{{Réf Article`<br>
+ `| titre = No violence against children is justifiable - it is always preventable`<br>
+ `| auteur = UNICEF Ghana `<br>
+ `| publication = unicef.org`<br>
+ `| date = 21 novembre 2018`<br>
+ `| page = url`<br>
+ `| langue = en`<br>
+ `| url = https://www.unicef.org/ghana/press-releases/no-violence-against-children-justifiable-it-always-preventable`<br>
+`}}`<br><br>
+
+`{{citation|citation= Nous remercions les commerçants. Nous sommes satisfaits de l'opération.}}`<br>
+`{{Réf Article`<br>
+ `| titre = Market fumigation: We're satisfied with exercise – Alima Mahama`<br>
+ `| auteur = GhanaWeb`<br>
+ `| publication = ghanaweb.com`<br>
+ `| date = 24 mars 2020`<br>
+ `| page = url`<br>
+ `| langue = en`<br>
+ `| url = https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Market-fumigation-We-re-satisfied-with-exercise-Alima-Mahama-902908`<br>
+`}}`<br><br>
+
+`== Liens externes ==`<br>
+`{{Autres projets|w=Alima Mahama}}`<br><br>
+
+`{{CLEDETRI: Mahama, Alima}}`<br>
+`[[Catégorie:Personnalité féminine ghanéenne]]`<br>
+`[[Catégorie:Naissance en 1957]]`<br>
