@@ -25,49 +25,48 @@
 
 ***
 
-`Alima Mahama`<br><br>
-
+`Agnes Asangalisa Chigabatia`<br><br>
 `{{ébauche}}`<br>
-`[[Fichier:Her Excellency Alima Mahama (Hajia).jpg|vignette|Alima Mahama]]`
-`'''{{w}}''', née le 17 novembre 1957, est une avocate et femme politique ghanéenne. Elle a été ministre des Affaires féminines et des enfants de janvier 2005 à janvier 2009 sous le mandat du président John Kufuor. `<br><br>
+`'''{{w}}''', née le 20 octobre 1956 à Chuchuliga dans la Région du Haut Ghana oriental et morte le 9 janvier 2024 est une femme politique ghanéenne et ancienne députée de la circonscription de Builsa Nord.`<br><br>
 
 `==Citations==`<br>
-`{{citation|citation= Je suis enthousiaste à l’idée de m’associer à l’Alliance pour aider à créer un marché pour les technologies de cuisson propre ici au Ghana et améliorer la vie des millions de personnes touchées par la pollution de l’air domestique. J’ai constaté de première main les conséquences de la cuisson sur des feux ouverts et des poêles très polluants. Nous devons régler ce problème pour sauver des vies, protéger l’environnement et autonomiser les femmes au Ghana et dans le monde.}}`<br>
+`{{citation|citation= Quand le peuple comprend que c’est de l’amour pur que vous leur portez, alors nous pouvons revenir à la table à dessin et parler politique.}}`<br>
 `{{Réf Article`<br>
- `| titre = Hon. Hajia Alima Mahama of Ghana Joins Leadership Council of the Global Alliance for Clean Cookstoves`<br>
- `| auteur = Clean Cooking Alliance`<br>
- `| publication = cleancooking.org`<br>
- `| date = 29 novembre 2017`<br>
+ `| titre = Sandema District Hospital Begs For PPE`<br>
+ `| auteur = GNA`<br>
+ `| publication = ModernGhana`<br>
+ `| date = 3 juillet 2020`<br>
  `| page = url`<br>
  `| langue = en`<br>
- `| url = https://cleancooking.org/news/11-29-2017-hon-hajia-alima-mahama-of-ghana-joins-leadership-council-of-the-global-alliance-for-clean-cookstoves/`<br>
+ `| url = https://www.modernghana.com/news/1013914/sandema-district-hospital-begs-for.html`<br>
 `}}`<br><br>
 
-`{{citation|citation= Je suis optimiste quant à un bond dans le développement humain de notre pays, si l’élan généré est maintenu et amplifié.}}`<br>
+`{{citation|citation= Pourquoi pratiquons-nous la politique de cette façon ? Ce n’est pas vrai et je mets en cause le message texte ; si nous obtenons le numéro, nous retrouverons celui qui l’a envoyé.}}`<br>
 `{{Réf Article`<br>
- `| titre = No violence against children is justifiable - it is always preventable`<br>
- `| auteur = UNICEF Ghana `<br>
- `| publication = unicef.org`<br>
- `| date = 21 novembre 2018`<br>
+ `| titre = Agnes Chigabatia denies being intimidated`<br>
+ `| auteur = ModernGhana`<br>
+ `| publication = modernghana.com`<br>
+ `| date = 19 avril 2008`<br>
  `| page = url`<br>
  `| langue = en`<br>
- `| url = https://www.unicef.org/ghana/press-releases/no-violence-against-children-justifiable-it-always-preventable`<br>
+ `| url = https://www.modernghana.com/news/163145/agnes-chigabatia-denies-being-intimidated.html`<br>
 `}}`<br><br>
 
-`{{citation|citation= Nous remercions les commerçants. Nous sommes satisfaits de l'opération.}}`<br>
+`{{citation|citation=Si nous, ceux sur le terrain, disons que quelqu’un n’est pas un candidat gagnable, écoutez-nous.}}`<br>
 `{{Réf Article`<br>
- `| titre = Market fumigation: We're satisfied with exercise – Alima Mahama`<br>
- `| auteur = GhanaWeb`<br>
- `| publication = ghanaweb.com`<br>
- `| date = 24 mars 2020`<br>
- `| page = url`<br>
+ `| titre = Chigabatia Charges NPP To Do Away With All Internal Camps To Be Able To Break The 8`<br>
+ `| auteur = GNA`<br>
+ `| publication = NewsGhana`<br>
+ `| date = 13 mai 2022`<br>
+ `| page = https://www.newsghana.com.gh/chigabatia-charges-npp-to-do-away-with-all-internal-camps-to-be-able-to-break-the-8/`<br>
  `| langue = en`<br>
- `| url = https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Market-fumigation-We-re-satisfied-with-exercise-Alima-Mahama-902908`<br>
+ `| url = https://www.newsghana.com.gh/chigabatia-charges-npp-to-do-away-with-all-internal-camps-to-be-able-to-break-the-8/`<br>
 `}}`<br><br>
 
 `== Liens externes ==`<br>
-`{{Autres projets|w=Alima Mahama}}`<br><br>
+`{{Autres projets|w=Agnes Asangalisa Chigabatia}}`<br><br>
 
-`{{CLEDETRI: Mahama, Alima}}`<br>
+`{{CLEDETRI: Chigabatia, Agnes Asangalisa}}`<br>
 `[[Catégorie:Personnalité féminine ghanéenne]]`<br>
-`[[Catégorie:Naissance en 1957]]`<br>
+`[[Catégorie:Naissance en 1956]]`<br>
+`[[Catégorie:Décès en 2024]]`<br>
