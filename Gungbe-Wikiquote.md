@@ -1,4 +1,4 @@
-Hermine Patricia Tomaïno Ndam Njoya
+`Elizabeth Kucinich`
 <br><br>
 `#SheSaid #SheSaidWAB`<br><br>
 [guw.wikiquote.org](https://guw.wikiquote.org/)
@@ -6,21 +6,17 @@ Hermine Patricia Tomaïno Ndam Njoya
 ***
 
 `{{b}}`<br>
-`'''[[w:Hermine Patricia Tomaïno Ndam Njoya|Hermine Patricia Tomaïno Ndam Njoya]]''' (he yin [[jiji]] to 26 Alunlunsun 1969) yin tonudọtọ, nawe ajọwatọ, po wekantọ de po he wá sọn Cameroun. Ewọ wẹ yin nukọntọ Democratic Union of Cameroon (UDC) tọn sọn plidopọ akọta 2021 tọn whenu gbọ́n. Ewọ wẹ yin asuṣiọsi Adamou Ndam Njoya tọn, mẹhe yin nukọntọ UDC tọn.`<br><br>
+`'''[[w:Elizabeth Kucinich|Elizabeth Jane Kucinich]]''' (he yin jiji taidi '''Harper''' to 22 Kóyànsun 1977) yin yọnnu Britain tọn de he nọ dọho sinsinyẹn na núdùdù jọwamọ tọn podọ nado dùnú matin olàn kanlin tọn. E ko basi sinima awe bo wlealọ hẹ Dennis Kucinich.`<br><br>
 
 `==Hoyidọ etọn lẹ==`<br>
-`*Ogbẹ̀ ṣie tin to owù mẹ.`<br>
-`**[https://actucameroun.com/2020/12/08/patricia-ndam-njoya-ma-vie-est-en-danger/ Patricia Ndam Njoya : «ma vie est en danger »]. Actu Cameroun. 8 Awewesun 2020`<br><br>
+`*Jidide tintindo to sọgodo mẹ nọ bẹjẹeji gbọn jidide tintindo to dewe mẹ, nugbonọ-yinyin na dewe, po adọgbigbo lọ tintindo nado zan gbẹzan towe po dali, e ma yin to aliho pipé de mẹ gba, ṣigba to aliho nugbo po nujọnu tọn de po mẹ. Dopodopo mítọn wẹ yin nujọnu. Nudide mítọn lẹ yin nujọnu. Linlẹn, hodidọ, po nuyiwa mítọn lẹ po yin nujọnu. Nọ yí ayajẹ do nọgbẹ̀ egbesọegbesọ, bo nọ kẹalọyi dotẹnmẹ hundote he na gọalọna hiẹ po lẹdo towe po nado whẹ́n ganji lẹ.`<br>
+`** [https://www.elizabethkucinich.com/ "Stand up, Embrace your power, Be your greatest you", in ElizabethKucinich.com (2016)].`<br><br>
 
-`*Mí tindo nuhudo osẹ́n he lodo lẹ tọn nado basi hihọ́na yọnnu lẹ po viyọnnu lẹ po.`<br>
-`**[https://mimimefoinfos.com/we-need-better-laws-to-protect-women-and-girls-hon-patricia-tomaino-njoya/ “We need better laws to protect women and girls” — Hon. Patricia Tomaino Njoya]. Mimimefo infos. 8 Whejisun 2021`<br><br>
-
-`*E vẹawu taun nado yin yọnnu de to tonudidọ mẹ, titengbe to aṣa de mẹ fie nuyiwa mawadodo tọn lẹ nọ yin bibasi sọta yọnnu lẹ po viyọnnu lẹ po te na ojlẹ dindẹn, ṣigba yẹn sọ yọnẹn dọ yọnnu lẹ nọ na sisi yọnnu lẹ to lẹdo mítọn mẹ.`<br>
-`**[https://mimimefoinfos.com/we-need-better-laws-to-protect-women-and-girls-hon-patricia-tomaino-njoya/ “We need better laws to protect women and girls” — Hon. Patricia Tomaino Njoya]. Mimimefo infos. 8 Whejisun 2021`<br><br>
+`*Whedepopenu he mí dùnú, mí nọ de nado nọgodona titonu de. To aliho glelilẹ tọn he mí de lẹ mẹ, mí sọgan nọgodona mẹde he nọ gọalọna sọgodo mítọn, kavi dehe nọ và ẹ sudo. Onú dopolọ yin nugbo gando nudide he mí nọ basi lẹ go. Tito dagbe hugan núdùdù agbasalilo tọn wẹ dehe tindo atin-sinsẹ́n po omá yọyọ susu po, okún gigọ́ lẹ, po jinukun lẹ po, podọ kanlin lẹ ma sù sọmọ. Ehe yọ́n na lẹdo lọ, na agbasalilo mítọn, podọ na kanlin lẹ. Yẹn yin mẹde he nọ dù omá kiki na yẹn nọ penukundo kanlin lẹ po sọgodo aihọn mítọn tọn po go wutu. Humọ, núdùdù hunsindagbe tọn nọ gọalọ nado doalọtena azọ̀n ylankan susu he nọ dẹn-to-aimẹ bo ma nọ yin hinhẹn gbayipe sọn mẹde dè, ehe bẹ ahunzọ̀n, kọgbidinamẹ sinsinyẹn ohùn tọn, ohùn-zọ̀n, po azọ̀n adọ́-vivi tọn po hẹn. Whedepopenu he mí dùnú, vlavo mí to azọ̀njẹ kavi to avùnho sọta ẹ.`<br>
+`** [https://www.elizabethkucinich.com/issues "Food, Regenerative Agriculture & Climate", in ElizabethKucinich.com (2016)].`<br><br>
 
 `==Nọtẹn devo lẹ==`<br><br>
 
 `[[Adà:Gbẹtọ lẹ]]`<br>
-`[[Adà:Cameroun-nu lẹ]]`<br>
-`[[Adà:Mẹhe yin jiji to 1969 lẹ]]`<br>
-
+`[[Adà:Britain-nu lẹ]]`<br>
+`[[Adà:Mẹhe yin jiji to 1977 lẹ]]`<br>
