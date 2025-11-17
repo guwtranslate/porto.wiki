@@ -1,5 +1,5 @@
 `Van Badham`<br><br>
-
+`guw.wikiquote.org`<br><br><br>
 `{{b}}`<br>
 `'''[[w:Van Badham|Vanessa "Van" Badham]]''' (he yin [[jiji]] to 1974) yin wekantọ de bosọ wá sọn Australia. E nọ daihun lanmẹyiya tọn lẹ po owe lẹ po, podọ e nọ kàn nupinpọn-do-plọnnu lẹ po aihundida awuvivi tọn lẹ po dai. E sọ nọ saba kanwe na nọtẹn Intẹnẹt tọn Guardian Australia tọn.`<br><br>
 
@@ -16,6 +16,7 @@
 ***
 
 `Agnes Asangalisa Chigabatia`<br><br>
+`fr.wikiquote.org`<br><br><br>
 `{{ébauche}}`<br>
 `'''{{w}}''', née le 20 octobre 1956 à Chuchuliga dans la Région du Haut Ghana oriental et morte le 9 janvier 2024 est une femme politique ghanéenne et ancienne députée de la circonscription de Builsa Nord.`<br><br>
 
