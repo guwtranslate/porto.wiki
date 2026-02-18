@@ -1,28 +1,25 @@
-`Welcome to the porto wiki!`
-`sɔ́n`
+Welcome to the porto wiki!
+
+`exelɛ`
+`{{g|ehelẹ}}`
 
 `=== Xogbe yiylɔ ===`
-`*[[w:en:Help:IPA|IPA]]:  /sɔ̃̄/`
+`*[[w:en:Help:IPA|IPA]]: /ē.hē.lɛ̄/`
 `<br>`
 
 `== Alɔdlɛndónùgbe ==`
+`'''exelɛ'''`
 
-`'''sɔ́n''' `
-
-`#'''Sɔ́n''' nɔ nyí yiyizan nadó jlɛ lexe onú awè dɛn dó yeɖelɛ dó sɔ.`
-`#:'''''Sɔ́n''' hwèzɛtɛn yì hwèyixɔ, [[Jixweyɛxwe]] ɖokpó wɛ tin''.`
-`# Enyí mǐ ɖɔ mɛɖe kavǐ nuɖe wá '''sɔ́n''' fiɖe, mǐ to xoɖɔ gandó dódónu etɔn go. `
-`#: ''Kinnikinni xe wá '''sɔ́n''' hwɛndó Juɖa tɔn mɛ.''`
+`#[[Wepo:These.png|thumb|Mɛɖe to alɔdlɛndó oján '''exelɛ'''.]] '''exelɛ''' nɔ nyí yiyizan nadó dlɛnalɔdó nǔxe xoɖɔ [[mǐ]] te xe [[húgǎn-ɖokpó]]; é nɔ nyí yiyizan nadó dlɛnalɔdó nǔxe sɛkpɔ mì lɛ.`
+`#:''[[avúnvi|Avúnvi]] '''exelɛ''' [[nyɔ́hwankpɛ]] tawun.''`
 
 `== Ogbè ɖevo lɛ ==`
 
 `=== Glɛnsigbe ===`
-`#[[wikt:en:from|from]]`
+`*[[wikt:en:these|these]]`
 
 `=== Flansegbe ===`
-`#[[wikt:fr:dès|dès]]`
-
+`*[[wikt:fr:ceux-ci|ceux-ci]]`
 
 `[[Adà:Alɔdlɛndónùgbe]]`
 
-https://guw.wiktionary.org/wiki/s%E1%BB%8Dn
