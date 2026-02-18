@@ -1,3 +1,29 @@
+`kpɛvi`
+
+
+`{{b|pẹvi}}`
+`=== Xogbe yiylɔ ===`
+`*[[w:en:Help:IPA|IPA]]: /k͡pɛvī/`
+`<br>`
+
+`== Zɛɛmɛgbe ==`
+`'''kpɛvi '''`
+
+`# Enyí [[nuɖe]] nyí '''kpɛvi''', é dóxya ɖɔɖɔ é ma [[klo]].`
+`#: ''Ajaka nyí kanlin '''kpɛvi''' ɖé.''`
+
+`== Ogbè ɖevo lɛ ==`
+
+`=== Glɛnsigbe ===`
+`*[[wikt:en:small|small]]`
+
+`=== Flansegbe ===`
+`*[[wikt:fr:petit|petit]]`
+
+`[[Adà:Zɛɛmɛgbe]]`
+
+
+
 `May Ellen Mofe-Damijo`
 
 
