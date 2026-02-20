@@ -2,25 +2,25 @@
 
 
 
-`{{b|enẹlẹ}}`
-`=== Xogbe yiylɔ ===`
-`<br>`
+* `{{b|enẹlẹ}}`
+* `=== Xogbe yiylɔ ===`
+* `<br>`
 
-`== Alɔdlɛndónùgbe ==`
-`'''enɛlɛ'''`
+* `== Alɔdlɛndónùgbe ==`
+* `'''enɛlɛ'''`
 
-`#[[Wepo:Those.png|thumb|Mɛɖe to alɔdlɛndó oján '''enɛlɛ'''.]] '''enɛlɛ''' nɔ nyí yiyizan nadó dlɛnalɔdó nǔxe xoɖɔ mǐ te xe húgǎn ɖokpó; é nɔ nyí yiyizan nadó dlɛnalɔdó nǔxe ma sɛkpɔ mì lɛ.`
-`#:''Yovozɛn '''enɛlɛ''' wɛ n'jlo ná xɔ.''`
+* `#[[Wepo:Those.png|thumb|Mɛɖe to alɔdlɛndó oján '''enɛlɛ'''.]] '''enɛlɛ''' nɔ nyí yiyizan nadó dlɛnalɔdó nǔxe xoɖɔ mǐ te xe húgǎn ɖokpó; é nɔ nyí yiyizan nadó dlɛnalɔdó nǔxe ma sɛkpɔ mì lɛ.`
+* `#:''Yovozɛn '''enɛlɛ''' wɛ n'jlo ná xɔ.''`
 
-`== Ogbè ɖevo lɛ ==`
+* `== Ogbè ɖevo lɛ ==`
 
-`=== Glɛnsigbe ===`
-`*[[wikt:en:those|those]]`
+* `=== Glɛnsigbe ===`
+* `*[[wikt:en:those|those]]`
 
-`=== Flansegbe ===`
-`*[[wikt:fr:ces|ces]]`
+* `=== Flansegbe ===`
+* `*[[wikt:fr:ces|ces]]`
 
-`[[Adà:Alɔdlɛndónùgbe]]`
+* `[[Adà:Alɔdlɛndónùgbe]]`
 
 
 
