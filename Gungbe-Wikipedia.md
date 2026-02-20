@@ -22,6 +22,7 @@
 
 * `[[Adà:Zɛɛmɛgbe]]`
 
+https://guw.wiktionary.org/wiki/p%E1%BA%B9vi
 
 
 * `May Ellen Mofe-Damijo`
