@@ -21,3 +21,5 @@
 * `*[[wikt:fr:cela|cela]]`
 
 * `[[Adà:Alɔdlɛndónùgbe]]`
+
+https://guw.wiktionary.org/wiki/en%E1%BA%B9
