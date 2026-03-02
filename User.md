@@ -5,6 +5,7 @@
 * Flesemille
 * Kodjossou
 * Houenou Constance
+* Prichomtik
 * Vlanisebint
 * Labadelan67
 * Tchitchi2
