@@ -1,5 +1,7 @@
 `Ifeoma Aggrey-Fynn`
+
 `{{g}}`
+
 `'''Ifeoma Iphie Aggrey-Fynn''' (he yin [[jiji]] to 8 Ayidosun 1980, bo basi matintọ to 2 Ayidosun 2015) mẹsusu nọ ylọ ẹ dọ Iphie, yin mẹhe nọ penukundo tito tele intanẹt ji tọn go to Naijilia he yin Ghana-nu de, wekantọ de po hodọtọ-gbangba tọn dé po.`
 
 `== Bẹjẹeji gbẹ̀zán etọn tọn po wehihia etọn po ==`
@@ -19,6 +21,9 @@
 `‎{{Reflist}}`
 
 `[[Adà:Otàn Gbẹzan tọn]]`
+
 `[[Adà:Yọnnu lẹ]]`
+
 `[[Adà:Mẹhe yin jiji to 1980 lẹ]]`
+
 `[[Adà:Mẹhe ku to 2015 lẹ]]`
