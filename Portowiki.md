@@ -5,6 +5,7 @@
 `'''Ifeoma Iphie Aggrey-Fynn''' (he yin [[jiji]] to 8 Ayidosun 1980, bo basi matintọ to 2 Ayidosun 2015) mẹsusu nọ ylọ ẹ dọ Iphie, yin mẹhe nọ penukundo tito tele intanẹt ji tọn go to Naijilia he yin Ghana-nu de, wekantọ de po hodọtọ-gbangba tọn dé po.`
 
 `== Bẹjẹeji gbẹ̀zán etọn tọn po wehihia etọn po ==`
+
 `Aggrey-Fynn yin jiji na otọ̀ Gnana-nu de bọ onọ etọn yin Naijilia-nu. E yin pinplọ́nwhẹn bosọ yi wehọmẹ to Naijilia. E yi wehọmẹ alavọ tọn to Abia state University, to fihe e mọ gbedewema ogbẹ́ pinplọ́n tọn yi té.`
 
 `==Azọ́n etọn lẹ ==`
