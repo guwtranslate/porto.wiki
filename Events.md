@@ -1,31 +1,3 @@
-`enɛlɛ`
-
-
-
-* `{{b|enẹlẹ}}`
-* `=== Xogbe yiylɔ ===`
-* `<br>`
-
-* `== Alɔdlɛndónùgbe ==`
-* `'''enɛlɛ'''`
-
-* `#[[Wepo:Those.png|thumb|Mɛɖe to alɔdlɛndó oján '''enɛlɛ'''.]] '''enɛlɛ''' nɔ nyí yiyizan nadó dlɛnalɔdó nǔxe xoɖɔ mǐ te xe húgǎn ɖokpó; é nɔ nyí yiyizan nadó dlɛnalɔdó nǔxe ma sɛkpɔ mì lɛ.`
-* `#:''Yovozɛn '''enɛlɛ''' wɛ n'jlo ná xɔ.''`
-
-* `== Ogbè ɖevo lɛ ==`
-
-* `=== Glɛnsigbe ===`
-* `*[[wikt:en:those|those]]`
-
-* `=== Flansegbe ===`
-* `*[[wikt:fr:ces|ces]]`
-
-* `[[Adà:Alɔdlɛndónùgbe]]`
-
-https://guw.wiktionary.org/wiki/en%E1%BA%B9l%E1%BA%B9
-
-
-
 * `Mercy Adoma Owusu-Nimoh`
 
 
