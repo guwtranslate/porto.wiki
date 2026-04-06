@@ -41,6 +41,7 @@ fr.wikipedia.org
 `== Liens externes ==`
 
 `{{Autorité}}`
+
 `{{DEFAULTSORT:Oku, Ekei Essien}}`
 
 `[[Catégorie:Naissance en janvier 1924]]`
