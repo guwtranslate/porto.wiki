@@ -1,24 +1,34 @@
+`guw.wiktionary.org`
 
-`ayɛyɛ`
+`ayinamɛ`
 
-`{{b|ayẹyẹ}}`
+`{{b|ayinamẹ}}`
 
 `=== Xogbe yiylɔ ===`
-`[[Wepo:Guw-ayẹyẹ.ogg|left|]]`
+
+`*[[w:en:Help:IPA|IPA]]:  /ā.jī.nã̄.mɛ̄/`
+
+`*[[Wepo:Guw-ayinamẹ.ogg|left|]]`
+
 `<br>`
 
 `== Nyǐkɔgbe ==`
-`'''ayɛyɛ''' (''húgǎn-ɖokpó'': '''[[ayɛyɛ lɛ]]''')`
 
-`# [[Wepo:Brachypelma_edit.jpg|thumb|ayɛyɛ]]'''ayɛyɛ''' nyí nutogbɛ̀ kpɛvi ɖé xe tindó afɔ̀ ciɖokpó bosɔ nɔ takan lɛdó nadó wle nuɖu.      `
-`#: ''Visunnu lɔ zinzɔnlin byɔ́ okan xe  '''ayɛyɛ''' lɔ ta mɛ.''`
+`'''ayinamɛ'''`
+
+`# Enyí a ná '''ayinamɛ''' mɛɖe, a ɖɔ nue a lɛnɖɔ é jɛ̀ ɖɔ é ni wà ná ɛn.`
+ 
+`#: ''Awanu tawun, n'wazɔn dó '''ayinamɛ''' xe a ná mi ji bɔ é gɔalɔna mi tawun.''`
 
 `== Ogbè ɖevo lɛ ==`
 
 `=== Glɛnsigbe ===`
-`*[[wikt:en:spider|spider]]`
+
+`*[[wikt:en:advice|advice]]`
 
 `=== Flansegbe ===`
-`*[[wikt:fr:araignée|araignée]]`
+
+`*[[wikt:fr:conseil|conseil]]`
+
 
 `[[Adà:Nyǐkɔgbe]]`
