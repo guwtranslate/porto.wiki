@@ -56,6 +56,10 @@
 `[[Adà:Mẹhe yin jiji to 2010 lẹ]]`
 
 
+`https://w.wiki/UKkd`
+
+
+`https://guw.wikiquote.org`
 
 
 `Romaine Yenido Gandonou/guw-bj`
