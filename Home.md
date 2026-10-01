@@ -55,7 +55,7 @@
 
 `[[Adà:Mẹhe yin jiji to 2010 lẹ]]`
 
-
+---
 `https://w.wiki/UKkd`
 
 
