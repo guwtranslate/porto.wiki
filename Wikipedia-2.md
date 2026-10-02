@@ -1,3 +1,5 @@
+`guw.wikipedia.org`
+
 `Pamela Kola/guw-bj`
 
 `{{g}}`
