@@ -32,7 +32,7 @@
 `[[Catégorie:Nageuse aux Jeux olympiques d'été de 2016]]`
 `[[Catégorie:Naissance en décembre 2000]]`
 
-`---`
+---
 `https://guw.wikiquote.org`
 
 `Laraïba Seibou`
@@ -57,7 +57,7 @@
 `[[Adà:Yọnnu Benẹnu lẹ]]`
 `[[Adà:Mẹhe yin jiji to 2000 lẹ]]`
 
-`---`
+---
 `https://guw.wikiquote.org`
 
 `Laraïba Seibou/guw-bj`
