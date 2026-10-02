@@ -13,8 +13,8 @@
 
 `==Citations==`
 `{{citation|citation=Quand on dit : « Je suis allée aux Jeux olympiques », les gens pensent automatiquement que je suis très forte. Cela crée des attentes très élevées à mon égard. `
-
 `}}`
+
 `{{Réf Article`
 `| titre = The wildcard: A Mount Holyoke swimmer’s Olympic journey`
 `| auteur = Mount Holyoke News`
