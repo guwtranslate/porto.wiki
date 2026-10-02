@@ -1,3 +1,5 @@
+`fr.wiktionary.org`
+
 `shive`
 
 `{{en construction}}`
