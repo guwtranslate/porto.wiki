@@ -1,50 +1,71 @@
-`https://w.wiki/UKkd`
+``https://w.wiki/UKkd``
 
-`https://guw.wikiquote.org`
+``https://guw.wikiquote.org``
 
-`Romaine Yenido Gandonou`
+`Rashidah Ismaili`
 
 `{{g}}`
 
-`'''[[w:Romaine Yenido Gandonou|Romaine Yenido Gandonou]]''', he yin [[jiji]] to 13 Abọ̀húsun 2010, to Akpro-Missérété, yin bọlu-afọtọn gbatọ Benin tọn de he nọ hò bọlu na otò lọ bo nọ hò bọlu to bọlugbátẹn lọ nukọn na Tambours FC to Ogbẹ́ bọlu-hò-gbẹ́ Benin tọn lẹ tọn daho hugan mẹ.`
-
+`'''[[w:Rashidah Ismaili|Rashidah Ismaili]]''', he sọ yin yinyọnẹn taidi '''Rashidah Ismaili AbuBakr''', yin mẹde he kàn ohó milomilo lẹ, otàn lẹ, hosọ kleun lẹ, po otangblo lẹ po, podọ e yin [[jiji]] to 1941 to Cotonou, Dahomey (he nọ yin yiylọdọ Benin todin), to Whèyihọ-waji Aflika tọn.`
 
 `==Hoyidọ etọn lẹ==`
 
-`*Hiẹ dona to vivẹnudo zọnmii, bo ma hẹn todido bu gbede blo, bosọ nọ wazọ́n sinsinyẹn, na dagbe tintindo to jọwamọ-liho poun ma ko pé wutu. Anadidena dewe ganji po azọ́n sinsinyẹn wiwà egbesọegbesọ po wẹ nọ hẹn we pọnte dogọ.`
-
+`*N'yiwanna wekinkan to whepoponu. Nuhe n'mọ, sè, kavi mọdọn'tin to ota na mi lẹpo wẹ n'jlo na kàn ẹn dai to ajiji mẹ.`
+ 
 `{{Réf Article`
-`| titre = Romaine Gandonou, 15 ans, machine à buts qui affole l'Europe`
-`| auteur = Ablam Gnamesso`
-`| publication = Sport News Africa`
-`| date = 26 Afínplọsun 2026`
+`| titre = Rashidah Ismaili : Une inspiration littéraire entre Afrique et Etats-Unis`
+`| auteur = Akouavi Assogba Migan`
+`| publication = Amina`
+`| date = Awewesun 2005`
 `| page = url`
 `| langue = fr`
-`| url = https://sportnewsafrica.com/articles/romaine-gandonou-15-ans-machine-a-buts-qui-affole-leurope`
+`| url = https://aflit.arts.uwa.edu.au/AMINAIsmailih.html`
 `}}`
 
-
-`*Azán he gbè omẹ lẹ de mi taidi pipli awetọ aihundida lọ tọn. Ojlẹ enẹ mẹ wẹ n'wá mọnukunnujẹemẹ dọ azọ́n sinsinyẹn wiwà wẹ nọ biọ vivẹnudido te podọ e sọgan hẹn kọdetọn dagbe daho wá na we. Podọ otọ́ ṣie nọ ylọ mi to whelẹponu; e nọ dọ nulẹpo na mi bo nọ dọ otàn etọn lẹpo na mi. E nọ na mi ayinamẹ.`
+`*Na nugbo tọn, e nọ vẹawuna mi nado yin anazọ́nwatọ nugbonọ de he nọ hò whẹho gandudu tọn lẹ tọn pọ́n. E tlẹ sinyẹnawuna wekantọ he wá sọn whẹndo Aflika tọn mẹ lẹ na mẹhe tin to aihọn mẹ lẹ nọ yinuwa hẹ mẹdevo lẹ po kanyinylan po na sinmẹ agbasa tọn yetọn wutu.`
 
 `{{Réf Article`
-`| titre = Bénin, Mondial U20, Barça, PSG… les grandes ambitions de Romaine Gandonou`
-`| auteur = Rédaction MEGA SPORTS`
-`| publication = Mega Sports Media`
-`| date = 8 Nuwhàsun 2026`
+`| titre = Rashidah Ismaili : Une inspiration littéraire entre Afrique et Etats-Unis`
+`| auteur = Akouavi Assogba Migan`
+`| publication = Amina`
+`| date = Awewesun 2005`
 `| page = url`
 `| langue = fr`
-`| url = https://megasportsmedia.com/articles/benin-mondial-u20-barca-psg-romaine-gandonou`
+`| url = https://aflit.arts.uwa.edu.au/AMINAIsmailih.html`
 `}}`
 
-`*Yanwle ṣie wẹ nado gọalọna bọlu-hò-gbẹ́ U20 tọn heyin Benin tọn nado mọ otẹn de yí to Kọfo Aihọn tọn to 2026.`
+`*Ogbẹ́ lọ yin dopo to ogbẹ́ daho hugan he gando azọ́n lọ po wekantọ he yin jiji to Aflika lẹ po kẹdẹ go mẹ.`
+
 `{{Réf Article`
-`| titre = Bénin : Barça et PSG en course pour le Mondial U20 avec Romaine Gandonou`
-`| auteur = La Rédaction`
-`| publication = Bénin Web TV`
-`| date = 8 Nuwhàsun 2026`
+`| titre = A poet's take on Jozi`
+`| auteur = Graeme Shackleford`
+`| publication = Northcliff Melville Times`
+`| date = 21 Nuwhàsun 2014`
 `| page = url`
-`| langue = fr`
-`| url = https://sport.beninwebtv.com/benin-barca-et-psg-en-course-pour-le-mondial-u20-avec-romaine-gandonou/`
+`| langue = en`
+`| url = https://www.citizen.co.za/northcliff-melville-times/news-headlines/2014/05/21/a-poets-take-on-jozi/`
+`}}`
+
+`*To finẹ, n'sọ lẹndọ n'yọ́n taun; omẹ lẹ to azọ́n yetọn wà po yanwle he họnwun de po, bo to nuhe yin nujọnu na otò lọ blebu wà.`
+`{{Réf Article`
+`| titre = A poet's take on Jozi`
+`| auteur = Graeme Shackleford`
+`| publication = Northcliff Melville Times`
+`| date = 21 Nuwhàsun 2014`
+`| page = url`
+`| langue = en`
+`| url = https://www.citizen.co.za/northcliff-melville-times/news-headlines/2014/05/21/a-poets-take-on-jozi/`
+`}}`
+
+`*Yé tin taidi onú awe he nọgodona mi to adà awe lẹpo mẹ.`
+`{{Réf Article`
+`| titre = Juju and Griots Salute Jayne Cortez, Amiri Baraka`
+`| auteur = Herb Boyd`
+`| publication = AFRO American Newspapers`
+`| date = 12 Afínplọsun 2014`
+`| page = url`
+`| langue = en`
+`| url = https://afro.com/juju-and-griots-salute-jayne-cortez-amiri-baraka/`
 `}}`
 
 `==Nọtẹn devo lẹ==`
@@ -53,57 +74,77 @@
 
 `[[Adà:Yọnnu Benẹnu lẹ]]`
 
-`[[Adà:Mẹhe yin jiji to 2010 lẹ]]`
+`[[Adà:Mẹhe yin jiji to 1941 lẹ]]`
+
 
 ---
-`https://w.wiki/UKkd`
+`Rashidah Ismaili/guw-bj`
 
-
-`https://guw.wikiquote.org`
-
-
-`Romaine Yenido Gandonou/guw-bj`
 
 `{{g}}`
 
-`'''[[w:Romaine Yenido Gandonou|Romaine Yenido Gandonou]]''', xe nyí [[jiji]] to 13 Abɔ̀xúsun 2010, to Akpro-Missérété, nyí bɔlu-afɔtɔn gbatɔ Bénin tɔn ɖé xe nɔ xò bɔlu ná otò lɔ bo nɔ xò bɔlu to bɔlugbátɛn lɔ nukɔn ná Tambours FC to Ogbɛ́ bɔlu-xò-gbɛ́ Bénin tɔn lɛ tɔn ɖaxo húgǎn mɛ.`
+`'''[[w:Rashidah Ismaili|Rashidah Ismaili]]''', xe sɔ nyí nyinywɛ tayiɖi '''Rashidah Ismaili AbuBakr''', nyí mɛɖe xe kàn oxó milomilo lɛ, otàn lɛ, xosɔ kleun lɛ, kpó otangblo lɛ kpó, kpóɖɔ é nyí [[jiji]] to 1941 to Cotonou, Dahomey (xe nɔ nyí yiylɔɖɔ Bénin todin), to Hwèyixɔ-waji Aflika tɔn.`
 
 `==Xoyiɖɔ etɔn lɛ==`
 
-`*Hyɛ ɖóná to vivɛnudó zɔnmii, bo ma hɛn todidó bu gbeɖe blo, bosɔ nɔ wazɔ́n sinsinnyɛ, ná ɖagbe tintindó to jɔwamɔ-lixo kpoun ma ko kpé wutu. Anaɖiɖena ɖéwe ganji kpó azɔ̌n sinsinnyɛ wiwà egbesɔegbesɔ kpó wɛ nɔ hɛn we kpɔnte dógɔ́.`
+`*N'yiwǎnna wekinkan to xwekpókponu. Nǔxe n'mɔ, sè, kavǐ mɔɖɔn'tin to ota ná mi lɛkpó wɛ n'jlo ná kàn ɛn ɖayǐ to ajiji mɛ. `
 
 `{{Réf Article`
-`| titre = Romaine Gandonou, 15 ans, machine à buts qui affole l'Europe`
-`| auteur = Ablam Gnamesso`
-`| publication = Sport News Africa`
-`| date = 26 Afínkplɔsun 2026`
+`| titre = Rashidah Ismaili : Une inspiration littéraire entre Afrique et Etats-Unis`
+`| auteur = Akouavi Assogba Migan`
+`| publication = Amina`
+`| date = Awewesun 2005`
 `| page = url`
 `| langue = fr`
-`| url = https://sportnewsafrica.com/articles/romaine-gandonou-15-ans-machine-a-buts-qui-affole-leurope`
+`| url = https://aflit.arts.uwa.edu.au/AMINAIsmailih.html`
 `}}`
 
-`*Azán xe gbè omɛ lɛ ɖé mi tayiɖi kpikpli awetɔ aihundida lɔ tɔn. Ojlɛ enɛ mɛ wɛ n'wá mɔnukúnnujɛemɛ ɖɔ azɔ̌n sinsinnyɛ wiwà wɛ nɔ byɔ́ vivɛnudidó te kpóɖɔ é sɔgan hɛn kɔɖetɔn ɖagbe ɖaxo wá ná we. Kpóɖɔ otɔ́ ce nɔ ylɔ mi to xwelɛkponu; é nɔ ɖɔ nulɛkpó ná mi bo nɔ ɖɔ otàn etɔn lɛkpó ná mi. É nɔ ná mi ayinamɛ.`
+`*Ná nǔgbó tɔn, é nɔ vɛawuna mi nadó nyí anazɔ́nwatɔ nǔgbónɔ ɖé xe nɔ xò hwɛxo ganɖuɖu tɔn lɛ tɔn kpɔ́n. É tlɛ sinnyɛawuna wekantɔ xe wá sɔ́n hwɛndó Aflika tɔn mɛ lɛ ná mɛxe tin to ayihɔ́n mɛ lɛ nɔ yinuwa xɛ mɛɖevo lɛ kpó kannyinyla kpó ná sinmɛ agbasa tɔn yětɔn wutu.`
 
 `{{Réf Article`
-`| titre = Bénin, Mondial U20, Barça, PSG… les grandes ambitions de Romaine Gandonou`
-`| auteur = Rédaction MEGA SPORTS`
-`| publication = Mega Sports Media`
-`| date = 8 Nuxwàsun 2026`
+`| titre = Rashidah Ismaili : Une inspiration littéraire entre Afrique et Etats-Unis`
+`| auteur = Akouavi Assogba Migan`
+`| publication = Amina`
+`| date = Awewesun 2005`
 `| page = url`
 `| langue = fr`
-`| url = https://megasportsmedia.com/articles/benin-mondial-u20-barca-psg-romaine-gandonou`
+`| url = https://aflit.arts.uwa.edu.au/AMINAIsmailih.html`
 `}}`
 
-`*Nyawle ce wɛ nadó gɔalɔna bɔlu-xò-gbɛ́ U20 tɔn xe nyí Bénin tɔn nadó mɔ otɛn ɖé yí to Kɔfo Ayihɔ́n tɔn to 2026.`
+`*Ogbɛ́ lɔ nyí ɖokpó to ogbɛ́ ɖaxo húgǎn xe gandó azɔ̌n lɔ kpó wekantɔ xe nyí jiji to Aflika lɛ kpó kɛɖɛ go mɛ.`
 
 `{{Réf Article`
-`| titre = Bénin : Barça et PSG en course pour le Mondial U20 avec Romaine Gandonou`
-`| auteur = La Rédaction`
-`| publication = Bénin Web TV`
-`| date = 8 Nuxwàsun 2026`
+`| titre = A poet's take on Jozi`
+`| auteur = Graeme Shackleford`
+`| publication = Northcliff Melville Times`
+`| date = 21 Nuxwàsun 2014`
 `| page = url`
-`| langue = fr`
-`| url = https://sport.beninwebtv.com/benin-barca-et-psg-en-course-pour-le-mondial-u20-avec-romaine-gandonou/`
+`| langue = en`
+`| url = https://www.citizen.co.za/northcliff-melville-times/news-headlines/2014/05/21/a-poets-take-on-jozi/`
+`}}`
+
+`*To finɛ, n'sɔ lɛnɖɔ n'nyɔ́ tawun; omɛ lɛ to azɔ̌n yětɔn wà kpó nyawle xe hɔnwun ɖé kpó, bo to nǔxe nyí nǔjɔnǔ ná otò lɔ blebu wà.`
+
+`{{Réf Article`
+`| titre = A poet's take on Jozi`
+`| auteur = Graeme Shackleford`
+`| publication = Northcliff Melville Times`
+`| date = 21 Nuxwàsun 2014`
+`| page = url`
+`| langue = en`
+`| url = https://www.citizen.co.za/northcliff-melville-times/news-headlines/2014/05/21/a-poets-take-on-jozi/`
+`}}`
+
+`*Yé tin tayiɖi onú awe xe nɔgoɖóná mi to adà awe lɛkpó mɛ.`
+
+`{{Réf Article`
+`| titre = Juju and Griots Salute Jayne Cortez, Amiri Baraka`
+`| auteur = Herb Boyd`
+`| publication = AFRO American Newspapers`
+`| date = 12 Afínkplɔsun 2014`
+`| page = url`
+`| langue = en`
+`| url = https://afro.com/juju-and-griots-salute-jayne-cortez-amiri-baraka/`
 `}}`
 
 `==Nɔtɛn ɖevo lɛ==`
@@ -112,4 +153,5 @@
 
 `[[Adà:Nyɔnu Benɛnu lɛ]]`
 
-`[[Adà:Mɛxe nyí jiji to 2010 lɛ]]`
+`[[Adà:Mɛxe nyí jiji to 1941 lɛ]]`
+
