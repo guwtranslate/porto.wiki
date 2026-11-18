@@ -35,8 +35,8 @@
 `}}`
 
 `{{citation|citation=Tous ces rôles sont très importants pour que nous soyons en partenariat régulier pour que les médias puissent diffuser de bonnes informations.`
-
 `}}`
+
 `{{Réf Article`
 `| titre = Législatives`
 `| auteur = news.alome.com`
