@@ -1,4 +1,4 @@
-`https://guw.wikipedia.org`
+`https://guw.wikiquote.org`
 
 `Angèle Dola Akofa Aguigah`
 
